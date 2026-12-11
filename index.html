@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resume Paper Size by Country: Letter or A4? (free checker)</title>
+<meta name="description" content="Letter (8.5 x 11 in) or A4 (210 x 297 mm) for your resume? Pick the country you apply to and see the paper size, usual length and photo custom, plus what happens when an A4 CV is printed on Letter.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:780px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h1 span{color:var(--accent)}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;display:block;margin:10px 0 4px}
+select,input{width:100%;font:inherit;padding:10px;border:1.5px solid var(--ink);background:#fff}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding:7px 0}
+.row b{font-family:"IBM Plex Mono",monospace;font-weight:500;text-align:right}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Fraunces,serif}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<h1>Resume paper size <span>by country</span></h1>
+<p class="lead">US and Canadian recruiters print and preview on Letter (8.5 x 11 in). Almost everyone else uses A4 (210 x 297 mm). A CV made on the wrong size still opens, but it prints with cut margins or shrunk text. Pick the country you apply to:</p>
+
+<div class="card">
+<label for="c">Country you apply to</label>
+<select id="c"></select>
+<div id="out"></div>
+</div>
+
+<h2>Will my file print correctly on the other size?</h2>
+<p>Printers usually scale a page to fit. Enter the margins of your PDF to see how much your text shrinks, or if something gets cut when scaling is off.</p>
+<div class="card">
+<label for="src">My PDF is on</label>
+<select id="src"><option value="a4">A4 (210 x 297 mm)</option><option value="letter">Letter (215.9 x 279.4 mm)</option></select>
+<div class="two">
+<div><label for="mt">Top and bottom margin (mm)</label><input id="mt" type="number" min="0" max="60" value="15"></div>
+<div><label for="ml">Left and right margin (mm)</label><input id="ml" type="number" min="0" max="60" value="15"></div>
+</div>
+<div id="out2"></div>
+</div>
+
+<h2>The two sizes side by side</h2>
+<table>
+<tr><th></th><th>Letter</th><th>A4</th></tr>
+<tr><td>Width</td><td>8.5 in, 215.9 mm</td><td>8.27 in, 210 mm</td></tr>
+<tr><td>Height</td><td>11 in, 279.4 mm</td><td>11.69 in, 297 mm</td></tr>
+<tr><td>Main users</td><td>United States, Canada, Mexico, Philippines, much of Central America, Colombia, Chile, Venezuela</td><td>UK, Ireland, all of Europe, India, Australia, New Zealand, Middle East, Africa, most of Asia and South America</td></tr>
+</table>
+<p class="note">A4 is 17.6 mm taller and 5.9 mm narrower than Letter. Fit to page scales an A4 page to 94.1% on Letter (height limits), and a Letter page to 97.3% on A4 (width limits). Paper size standards: <a href="https://www.iso.org/standard/36631.html">ISO 216</a> for A4, ANSI/ASME Y14.1 for Letter. The resume habits below are common practice, not law: when a job ad asks for something else, follow the ad.</p>
+
+<h2>Quick rules that save a rejected CV</h2>
+<ul>
+<li>Send a PDF, not a Word file, unless the ad asks for Word: the layout stays the same on every screen.</li>
+<li>Applying to a US or Canadian employer from abroad: switch to Letter and keep it to one page unless you have many years of experience.</li>
+<li>Applying to Europe from North America: switch to A4. In Germany, Austria and Switzerland a photo is still common, in the UK and Ireland leave it out.</li>
+<li>Keep at least 12 mm (about 0.5 in) margins: the content then survives printing on either size.</li>
+</ul>
+
+<div class="app">
+<p><b>Writing the CV on your phone?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dpaper-size">Resume Builder for Android</a> asks which country you apply to and sets Letter for the US and Canada, A4 elsewhere, with a page length check before you export the PDF. No account, and writing works offline.</p>
+</div>
+<p class="note">Made by Play3rs. This page stores nothing and sends nothing.</p>
+</main>
+<script>
+// paper: L = Letter, A = A4 ; pages: usual length ; photo: usual custom
+const C=[
+ ["United States","L","1 page (2 if 10+ years of experience)","No photo (anti discrimination practice)"],
+ ["Canada","L","1 to 2 pages","No photo"],
+ ["Mexico","L","1 to 2 pages","Photo sometimes requested, optional"],
+ ["Philippines","L","1 to 2 pages","Photo common"],
+ ["Colombia","L","1 to 2 pages","Photo common"],
+ ["Chile","L","1 to 2 pages","Photo common, optional"],
+ ["United Kingdom","A","2 pages","No photo"],
+ ["Ireland","A","2 pages","No photo"],
+ ["Germany","A","1 to 2 pages (Lebenslauf)","Photo common, optional"],
+ ["Austria","A","1 to 2 pages","Photo common, optional"],
+ ["Switzerland","A","1 to 2 pages","Photo common"],
+ ["France","A","1 page (2 if senior)","Photo optional"],
+ ["Spain","A","1 to 2 pages","Photo common, optional"],
+ ["Italy","A","1 to 2 pages","Photo optional"],
+ ["Netherlands","A","1 to 2 pages","Photo optional"],
+ ["Belgium","A","1 to 2 pages","Photo optional"],
+ ["Portugal","A","1 to 2 pages","Photo optional"],
+ ["Poland","A","1 to 2 pages","Photo optional"],
+ ["Sweden","A","1 to 2 pages","Photo optional"],
+ ["India","A","1 to 2 pages","Photo optional"],
+ ["Australia","A","2 to 3 pages","No photo"],
+ ["New Zealand","A","2 pages","No photo"],
+ ["United Arab Emirates","A","1 to 2 pages","Photo common"],
+ ["Saudi Arabia","A","1 to 2 pages","Photo common"],
+ ["Brazil","A","1 to 2 pages","Photo optional"],
+ ["Argentina","A","1 to 2 pages","Photo optional"],
+ ["South Africa","A","2 pages","Photo optional"],
+ ["Singapore","A","1 to 2 pages","Photo optional"],
+ ["Japan","A","Standard rirekisho form or 1 to 2 pages","Photo expected on the rirekisho"],
+ ["China","A","1 to 2 pages","Photo common"]
+];
+const P={L:"Letter, 8.5 x 11 in (215.9 x 279.4 mm)",A:"A4, 210 x 297 mm (8.27 x 11.69 in)"};
+const c=document.getElementById('c');
+C.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=x[0];c.appendChild(o)});
+function row(k,v,cl){return '<div class="row"><span>'+k+'</span><b'+(cl?' class="'+cl+'"':'')+'>'+v+'</b></div>'}
+function show(){const x=C[c.value];document.getElementById('out').innerHTML=row('Paper size',P[x[1]],'ok')+row('Usual length',x[2])+row('Photo',x[3])+row('Margins','12 to 25 mm (0.5 to 1 in)');}
+c.onchange=show;show();
+const S={a4:[210,297],letter:[215.9,279.4]};
+function fit(){
+ const s=document.getElementById('src').value,d=s==='a4'?'letter':'a4';
+ const mt=Math.max(0,+document.getElementById('mt').value||0),ml=Math.max(0,+document.getElementById('ml').value||0);
+ const [sw,sh]=S[s],[dw,dh]=S[d];
+ const k=Math.min(dw/sw,dh/sh),pct=(k*100).toFixed(1);
+ const fs=(10*k).toFixed(1);
+ // no scaling: page centred, overflow cut from each side
+ const cutV=Math.max(0,(sh-dh)/2-mt),cutH=Math.max(0,(sw-dw)/2-ml);
+ const name=d==='a4'?'A4':'Letter';
+ let h=row('Fit to page on '+name,pct+'% (10 pt text prints at '+fs+' pt)',k>0.95?'ok':'');
+ h+=row('Actual size, top and bottom',cutV>0?cutV.toFixed(1)+' mm of text cut each side':'nothing cut',cutV>0?'bad':'ok');
+ h+=row('Actual size, left and right',cutH>0?cutH.toFixed(1)+' mm of text cut each side':'nothing cut',cutH>0?'bad':'ok');
+ document.getElementById('out2').innerHTML=h;
+}
+['src','mt','ml'].forEach(i=>document.getElementById(i).oninput=fit);fit();
+</script>
+</body>
+</html>
