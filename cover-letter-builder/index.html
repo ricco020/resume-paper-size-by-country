@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cover Letter Builder: 3 Paragraphs, Free, Private (also Recommendation Letters)</title>
+<meta name="description" content="Write a cover letter in three short paragraphs: opening, why you, closing. Live preview, word count, checks that the role and company are named. Also builds a recommendation letter. Runs in your browser, nothing is uploaded.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;font-size:14px;display:block;margin:12px 0 4px}
+.hint{font-size:13px;opacity:.8;margin:2px 0 0}
+input,textarea{width:100%;font:15px/1.45 "IBM Plex Sans",sans-serif;padding:10px;border:1.5px solid var(--ink);background:#fff}
+textarea{min-height:90px;resize:vertical}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.sheet{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08);padding:28px 30px;font:14px/1.55 Georgia,serif;min-height:420px;white-space:pre-wrap}
+.tabs button,.act button{font:600 15px "IBM Plex Sans",sans-serif;padding:8px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;margin:0 6px 6px 0}
+.tabs button[aria-pressed=true],.act button.p{background:var(--accent);color:#fff}
+.checks{list-style:none;padding:0;margin:14px 0 0;font-size:15px}
+.checks li{border-bottom:1px dashed var(--line);padding:5px 0}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<p class="note"><a href="../">Resume paper size by country</a> · <a href="../one-page/">One page or two?</a> · <a href="../resume-keyword-checker/">Keyword checker</a> · Cover letter builder</p>
+<h1>A cover letter in <em>three paragraphs</em></h1>
+<p class="lead">Most cover letters are too long and say nothing the resume does not. This builder keeps the structure a recruiter reads in under a minute: which job and why you fit, two or three facts that match the ad, a short closing. Switch to <b>recommendation letter</b> if you are writing for someone else.</p>
+
+<div class="card">
+<div class="tabs"><button id="tCover" type="button" aria-pressed="true">Cover letter</button><button id="tReco" type="button" aria-pressed="false">Recommendation letter</button></div>
+<div class="cols">
+<div>
+<label for="me">Your name and contact line</label><input id="me" placeholder="Alex Martin · alex@example.com · +1 555 0100">
+<label for="f0" id="l0"></label><input id="f0">
+<label for="f1" id="l1"></label><input id="f1">
+<label for="f2" id="l2"></label><textarea id="f2"></textarea><p class="hint" id="h2"></p>
+<label for="f3" id="l3"></label><textarea id="f3" style="min-height:130px"></textarea><p class="hint" id="h3"></p>
+<label for="f4" id="l4"></label><textarea id="f4"></textarea><p class="hint" id="h4"></p>
+</div>
+<div>
+<div class="sheet" id="sheet"></div>
+<ul class="checks" id="checks"></ul>
+<div class="act" style="margin-top:12px"><button class="p" id="copy" type="button">Copy text</button><button id="dl" type="button">Download .txt</button></div>
+</div>
+</div>
+</div>
+
+<h2>Why three paragraphs</h2>
+<p>The resume already lists your jobs. The letter has one job: connect two or three of them to <b>this</b> ad. So the opening names the position and the company (a generic letter is spotted at once), the middle gives facts with a result where you have one ("cut invoice errors by 30 %" beats "detail-oriented"), and the closing thanks the reader and says you are available to talk. That fits on one page with room to spare.</p>
+<p><b>Length.</b> The word count is shown as you type. The examples behind the "Fill with an example" button are about 100 words of body text, and that is enough when every sentence carries a fact. The builder does not block a longer text: it flags the letter once the body passes 400 words, where it starts to crowd a single printed page at a normal font size.</p>
+<p><b>Recommendation letter.</b> Same three blocks, other content: how you know the person (your role, theirs, how long), two or three concrete examples of their work and results, then a clear recommendation and an offer to answer questions. If you do not know the recipient, "To whom it may concern" is still accepted.</p>
+
+<div class="app">
+<p><b>On your phone?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dcover-letter-builder">Resume Builder for Android</a> has the same three blocks with the same hints, reuses the name and contact details of your CV, and exports the cover letter or the recommendation letter as a PDF. Writing the CV and one template are free. The letter PDF export is part of Pro, together with all templates and unlimited CV exports.</p>
+</div>
+<p class="note">Made by Play3rs. This page stores nothing and sends nothing: the letter is built in your browser.</p>
+</main>
+<script>
+// labels and hints copied from the app (lib/l10n/app_en.arb: letter* and reco* keys)
+const MODES={
+ cover:{title:'Cover letter',f:['Company or recipient','Position you apply for','1. Opening','2. Why you','3. Closing'],
+  h:['','','Say which job you apply for and the one reason you are a fit.','Two or three facts from your experience that match the job.','Thank the reader and say you are available to talk.'],
+  ex:['Northwind Logistics','Operations Coordinator','I am applying for the Operations Coordinator role at Northwind Logistics. Three years of running daily dispatch for a regional carrier taught me to keep shipments moving when plans change.','At Brightline Freight I scheduled 40 to 60 deliveries a day across two depots.\nI rebuilt the delivery checklist and late deliveries fell from 9 % to 4 % in six months.\nI trained four new dispatchers on the routing software we used.','Thank you for reading my application. I would be glad to talk about how I could help your team, and I am available for a call this week.']},
+ reco:{title:'Recommendation letter',f:['Addressed to (or: To whom it may concern)','Person you recommend','1. How you know them','2. Their strengths','3. Your recommendation'],
+  h:['','','Your role, theirs, and how long you worked together.','Two or three concrete examples of their work and results.','Recommend them clearly and offer to answer questions.'],
+  ex:['To whom it may concern','Jordan Lee','I managed Jordan Lee for two years as head of the support team at Brightline Freight, where Jordan worked as a senior support agent.','Jordan cut our average first reply time from 11 hours to 3 by reorganising the shared inbox.\nJordan wrote the 25 help articles that still answer most customer questions.\nNew hires asked to shadow Jordan more than anyone else on the team.','I recommend Jordan without reservation for any role in customer operations. I am happy to answer questions by email or phone.']}
+};
+let mode='cover';
+const $=id=>document.getElementById(id);
+const words=s=>(s.trim().match(/\S+/g)||[]).length;
+const lines=s=>s.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+function setMode(m){
+ mode=m;const M=MODES[m];
+ $('tCover').setAttribute('aria-pressed',m==='cover');$('tReco').setAttribute('aria-pressed',m==='reco');
+ for(let i=0;i<5;i++){$('l'+i).textContent=M.f[i];$('f'+i).value='';$('f'+i).placeholder=M.ex[i].split('\n')[0];if($('h'+i))$('h'+i).textContent=M.h[i]}
+ render();
+}
+function fillExample(){const M=MODES[mode];for(let i=0;i<5;i++)$('f'+i).value=M.ex[i];if(!$('me').value)$('me').value='Alex Martin · alex@example.com · +1 555 0100';render()}
+function build(){
+ const v=[0,1,2,3,4].map(i=>$('f'+i).value.trim()),me=$('me').value.trim();
+ const name=me.split('·')[0].trim();
+ const today=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+ const out=[];
+ if(me)out.push(me,'');
+ out.push(today,'');
+ if(mode==='cover'){if(v[0])out.push(v[0],'');if(v[1])out.push('Re: '+v[1],'');out.push(v[0]&&!/concern/i.test(v[0])?'Dear '+v[0]+' hiring team,':'Dear hiring manager,','')}
+ else{out.push(v[0]?v[0]+',':'To whom it may concern,','');if(v[1])out.push('Re: recommendation for '+v[1],'')}
+ for(const p of [v[2],lines(v[3]).join(' '),v[4]])if(p)out.push(p,'');
+ out.push('Sincerely,',name||'');
+ return {text:out.join('\n'),v};
+}
+function render(){
+ const {text,v}=build();$('sheet').textContent=text;
+ const body=words(v[2])+words(v[3])+words(v[4]);
+ const lc=s=>s.toLowerCase();
+ const facts=lines(v[3]).length;
+ const c=[];
+ if(mode==='cover'){
+  c.push([!!v[1]&&lc(v[2]).includes(lc(v[1])),'Opening names the position'+(v[1]?' ("'+v[1]+'")':'')]);
+  c.push([!!v[0]&&lc(v[2]).includes(lc(v[0])),'Opening names the company'+(v[0]?' ("'+v[0]+'")':'')]);
+ }else{
+  c.push([!!v[1]&&lc(v[2]+' '+v[3]+' '+v[4]).includes(lc(v[1]).split(' ')[0]),'Letter names the person you recommend']);
+ }
+ c.push([facts>=2&&facts<=3,'Middle block: '+facts+' fact'+(facts===1?'':'s')+' (aim for 2 or 3, one per line)']);
+ c.push([/\d/.test(v[3]),'Middle block contains at least one figure (a result, a count, a duration)']);
+ c.push([!!v[4],'Closing paragraph written']);
+ c.push([body>0&&body<=400,'Body: '+body+' words'+(body>400?' (over 400: likely to crowd one page)':'')]);
+ $('checks').innerHTML=c.map(([ok,t])=>`<li><span class="${ok?'ok':'bad'}">${ok?'✓':'○'}</span> ${t.replace(/[&<>]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[x]))}</li>`).join('');
+ return c;
+}
+$('tCover').onclick=()=>setMode('cover');$('tReco').onclick=()=>setMode('reco');
+for(const id of ['me','f0','f1','f2','f3','f4'])$(id).addEventListener('input',render);
+$('copy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(build().text);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy text',1500)};
+$('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([build().text],{type:'text/plain'}));a.download=(mode==='cover'?'cover-letter':'recommendation-letter')+'.txt';a.click()};
+setMode('cover');
+const ex=document.createElement('button');ex.type='button';ex.textContent='Fill with an example';ex.onclick=fillExample;document.querySelector('.tabs').appendChild(ex);
+</script>
+</body></html>
