@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tamaño carta o A4 para el currículum: qué papel usar según el país</title>
+<meta name="description" content="Elige el país al que postulas y mira si tu CV va en tamaño carta (EE. UU., Canadá, México, Colombia, Chile) o A4, cuántas páginas y si lleva foto. Calcula cuánto se reduce o se corta al imprimir en el otro tamaño. Gratis.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/es/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/resume-paper-size-by-country/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/resume-paper-size-by-country/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://ricco020.github.io/resume-paper-size-by-country/pt/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/resume-paper-size-by-country/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:780px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h1 span{color:var(--accent)}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;display:block;margin:10px 0 4px}
+select,input{width:100%;font:inherit;padding:10px;border:1.5px solid var(--ink);background:#fff}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding:7px 0}
+.row b{font-family:"IBM Plex Mono",monospace;font-weight:500;text-align:right}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Fraunces,serif}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<h1>Tamaño de papel del currículum <span>por país</span></h1>
+<p class="lead">En EE. UU., Canadá, México, Colombia y Chile se imprime y se ve en tamaño carta (8,5 x 11 in). Casi todo el resto del mundo usa A4 (210 x 297 mm). Un CV hecho en el tamaño equivocado se abre igual, pero se imprime con márgenes cortados o texto reducido. Elige el país al que postulas:</p>
+
+<div class="card">
+<label for="c">País al que postulas</label>
+<select id="c"></select>
+<div id="out"></div>
+</div>
+
+<h2>¿Mi archivo se imprimirá bien en el otro tamaño?</h2>
+<p>Las impresoras suelen ajustar la página al papel. Introduce los márgenes de tu PDF para ver cuánto se reduce el texto, o si algo se corta cuando no se ajusta.</p>
+<div class="card">
+<label for="src">Mi PDF está en</label>
+<select id="src"><option value="a4">A4 (210 x 297 mm)</option><option value="letter">Carta (215,9 x 279,4 mm)</option></select>
+<div class="two">
+<div><label for="mt">Margen superior e inferior (mm)</label><input id="mt" type="number" min="0" max="60" value="15"></div>
+<div><label for="ml">Margen izquierdo y derecho (mm)</label><input id="ml" type="number" min="0" max="60" value="15"></div>
+</div>
+<div id="out2"></div>
+</div>
+
+<h2>Los dos tamaños lado a lado</h2>
+<table>
+<tr><th></th><th>Carta</th><th>A4</th></tr>
+<tr><td>Ancho</td><td>8,5 in, 215,9 mm</td><td>8,27 in, 210 mm</td></tr>
+<tr><td>Alto</td><td>11 in, 279,4 mm</td><td>11,69 in, 297 mm</td></tr>
+<tr><td>Países principales</td><td>Estados Unidos, Canadá, México, Filipinas, gran parte de Centroamérica, Colombia, Chile, Venezuela</td><td>Reino Unido, Irlanda, toda Europa, India, Australia, Nueva Zelanda, Oriente Medio, África, la mayor parte de Asia y de Sudamérica</td></tr>
+</table>
+<p class="note">A4 es 17,6 mm más alto y 5,9 mm más estrecho que carta. «Ajustar a la página» reduce una página A4 al 94,1 % en carta (limita el alto) y una página carta al 97,3 % en A4 (limita el ancho). Normas de tamaño: <a href="https://www.iso.org/standard/36631.html">ISO 216</a> para A4, ANSI/ASME Y14.1 para carta. Las costumbres de CV de abajo son práctica habitual, no ley: si la oferta pide otra cosa, sigue la oferta.</p>
+
+<h2>Reglas rápidas que evitan un CV rechazado</h2>
+<ul>
+<li>Envía un PDF, no un Word, salvo que la oferta pida Word: el diseño se ve igual en todas las pantallas.</li>
+<li>¿Postulas a una empresa de EE. UU. o Canadá desde fuera? Cambia a carta y quédate en una página salvo que tengas muchos años de experiencia.</li>
+<li>¿Postulas a Europa desde América? Cambia a A4. En Alemania, Austria y Suiza la foto sigue siendo habitual, en el Reino Unido e Irlanda no la pongas.</li>
+<li>Deja márgenes de al menos 12 mm (unos 0,5 in): el contenido sobrevive a la impresión en cualquiera de los dos tamaños.</li>
+</ul>
+
+<p>¿No sabes si quedarte en una página? <a href="../one-page/">Mira el límite según tu etapa profesional y el país</a> (en inglés).</p>
+<p>¿Postulas a una oferta concreta? <a href="../resume-keyword-checker/es/">Comprueba qué palabras clave de la oferta faltan en tu CV</a>.</p>
+<p>¿Necesitas la carta que lo acompaña? <a href="../cover-letter-builder/es/">Crea una carta de presentación en tres párrafos o una carta de recomendación</a>.</p>
+<div class="app">
+<p><b>¿Escribes el CV en el teléfono?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;hl=es&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dpaper-size-es">Resume Builder para Android</a> pregunta a qué país postulas y pone carta para EE. UU. y Canadá, A4 en el resto, con un control de páginas antes de exportar el PDF. Sin cuenta, y la redacción funciona sin conexión.</p>
+</div>
+<p class="note">Hecho por Play3rs. Esta página no guarda ni envía nada.</p>
+</main>
+<script>
+// paper: L = Letter, A = A4 ; pages: usual length ; photo: usual custom
+const C=[["Estados Unidos", "L", "1 página (2 con más de 10 años de experiencia)", "Sin foto (práctica contra la discriminación)"], ["Canadá", "L", "1 a 2 páginas", "Sin foto"], ["México", "L", "1 a 2 páginas", "A veces se pide foto, opcional"], ["Filipinas", "L", "1 a 2 páginas", "Foto habitual"], ["Colombia", "L", "1 a 2 páginas", "Foto habitual"], ["Chile", "L", "1 a 2 páginas", "Foto habitual, opcional"], ["Reino Unido", "A", "2 páginas", "Sin foto"], ["Irlanda", "A", "2 páginas", "Sin foto"], ["Alemania", "A", "1 a 2 páginas (Lebenslauf)", "Foto habitual, opcional"], ["Austria", "A", "1 a 2 páginas", "Foto habitual, opcional"], ["Suiza", "A", "1 a 2 páginas", "Foto habitual"], ["Francia", "A", "1 página (2 si tienes experiencia)", "Foto opcional"], ["España", "A", "1 a 2 páginas", "Foto habitual, opcional"], ["Italia", "A", "1 a 2 páginas", "Foto opcional"], ["Países Bajos", "A", "1 a 2 páginas", "Foto opcional"], ["Bélgica", "A", "1 a 2 páginas", "Foto opcional"], ["Portugal", "A", "1 a 2 páginas", "Foto opcional"], ["Polonia", "A", "1 a 2 páginas", "Foto opcional"], ["Suecia", "A", "1 a 2 páginas", "Foto opcional"], ["India", "A", "1 a 2 páginas", "Foto opcional"], ["Australia", "A", "2 a 3 páginas", "Sin foto"], ["Nueva Zelanda", "A", "2 páginas", "Sin foto"], ["Emiratos Árabes Unidos", "A", "1 a 2 páginas", "Foto habitual"], ["Arabia Saudí", "A", "1 a 2 páginas", "Foto habitual"], ["Brasil", "A", "1 a 2 páginas", "Foto opcional"], ["Argentina", "A", "1 a 2 páginas", "Foto opcional"], ["Sudáfrica", "A", "2 páginas", "Foto opcional"], ["Singapur", "A", "1 a 2 páginas", "Foto opcional"], ["Japón", "A", "Formulario estándar rirekisho o 1 a 2 páginas", "Foto esperada en el rirekisho"], ["China", "A", "1 a 2 páginas", "Foto habitual"]];
+const P={L:"Carta, 8,5 x 11 in (215,9 x 279,4 mm)",A:"A4, 210 x 297 mm (8,27 x 11,69 in)"};
+const c=document.getElementById('c');
+C.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=x[0];c.appendChild(o)});
+function row(k,v,cl){return '<div class="row"><span>'+k+'</span><b'+(cl?' class="'+cl+'"':'')+'>'+v+'</b></div>'}
+function show(){const x=C[c.value];document.getElementById('out').innerHTML=row("Tamaño de papel",P[x[1]],'ok')+row("Extensión habitual",x[2])+row("Foto",x[3])+row("Márgenes","12 a 25 mm (0,5 a 1 in)");}
+c.onchange=show;show();
+const S={a4:[210,297],letter:[215.9,279.4]};
+function fit(){
+ const s=document.getElementById('src').value,d=s==='a4'?'letter':'a4';
+ const mt=Math.max(0,+document.getElementById('mt').value||0),ml=Math.max(0,+document.getElementById('ml').value||0);
+ const [sw,sh]=S[s],[dw,dh]=S[d];
+ const k=Math.min(dw/sw,dh/sh),pct=(k*100).toFixed(1);
+ const fs=(10*k).toFixed(1);
+ // no scaling: page centred, overflow cut from each side
+ const cutV=Math.max(0,(sh-dh)/2-mt),cutH=Math.max(0,(sw-dw)/2-ml);
+ const name=d==='a4'?'A4':"Carta";
+ let h=row("Ajustar a la página en "+name,pct.replace('.',',')+' %'+" (un texto de 10 pt se imprime a "+fs.replace('.',',')+" pt)",k>0.95?'ok':'');
+ h+=row("Tamaño real, arriba y abajo",cutV>0?cutV.toFixed(1).replace('.',',')+" mm de texto cortados por lado":"nada cortado",cutV>0?'bad':'ok');
+ h+=row("Tamaño real, izquierda y derecha",cutH>0?cutH.toFixed(1).replace('.',',')+" mm de texto cortados por lado":"nada cortado",cutH>0?'bad':'ok');
+ document.getElementById('out2').innerHTML=h;
+}
+['src','mt','ml'].forEach(i=>document.getElementById(i).oninput=fit);fit();
+</script>
+</body>
+</html>
