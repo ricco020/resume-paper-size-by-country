@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vérificateur de mots-clés de CV : comparez votre CV à une offre (gratuit, privé)</title>
+<meta name="description" content="Collez une offre d'emploi et votre CV : voyez quels mots-clés de l'offre figurent déjà dans votre CV et lesquels manquent. Simples comptages, aucun score inventé. Tout reste dans votre navigateur.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/resume-keyword-checker/fr/"><link rel="alternate" hreflang="fr" href="https://ricco020.github.io/resume-paper-size-by-country/resume-keyword-checker/fr/"><link rel="alternate" hreflang="de" href="https://ricco020.github.io/resume-paper-size-by-country/resume-keyword-checker/de/"><link rel="alternate" hreflang="es" href="https://ricco020.github.io/resume-paper-size-by-country/resume-keyword-checker/es/"><link rel="alternate" hreflang="pt" href="https://ricco020.github.io/resume-paper-size-by-country/resume-keyword-checker/pt/"><link rel="alternate" hreflang="en" href="https://ricco020.github.io/resume-paper-size-by-country/resume-keyword-checker/"><link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/resume-paper-size-by-country/resume-keyword-checker/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:780px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h1 span{color:var(--accent)}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;display:block;margin:10px 0 4px}
+select,input{width:100%;font:inherit;padding:10px;border:1.5px solid var(--ink);background:#fff}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding:7px 0}
+.row b{font-family:"IBM Plex Mono",monospace;font-weight:500;text-align:right}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Fraunces,serif}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px 18px}
+label{font-weight:600;font-size:14px;display:block;margin-bottom:4px}
+select{width:100%;font:inherit;padding:9px 10px;border:1.5px solid currentColor;background:#fff}
+.out{margin-top:16px}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #ccc;padding:7px 0}
+.row b{text-align:right}
+textarea{width:100%;min-height:150px;font:15px/1.45 "IBM Plex Sans",sans-serif;padding:10px;border:1.5px solid var(--ink);background:#fff;resize:vertical}.chips span{display:inline-block;border:1.5px solid var(--ink);padding:2px 9px;margin:3px 4px 3px 0;font-size:14px;background:#fff}.chips .m{border-color:var(--warn);color:var(--warn);font-weight:600}.chips .c{border-color:var(--accent);color:var(--accent)}button{font:600 16px "IBM Plex Sans",sans-serif;padding:10px 18px;border:2px solid var(--ink);background:var(--accent);color:#fff;cursor:pointer;margin-top:10px}
+</style>
+</head>
+<body><main>
+<p class="note"><a href="../../">Format de CV par pays</a> · <a href="../../one-page/">Une page ou deux ?</a> · Vérificateur de mots-clés · <a href="../../cover-letter-builder/fr/">Lettre de motivation</a> · <a href="../">English</a></p>
+<h1>Votre CV reprend-il les <em>mots de l'offre</em> ?</h1>
+<p class="lead">Les recruteurs et les logiciels de suivi des candidatures cherchent les termes que l'offre répète. Collez l'offre et votre CV : vous obtenez les termes clés de l'offre, les plus répétés d'abord, séparés entre ceux que votre CV contient déjà et ceux qui lui manquent.</p>
+
+<div class="card">
+<label for="ad">Offre d'emploi</label>
+<textarea id="ad" placeholder="Collez ici la description du poste"></textarea>
+<label for="cv">Votre CV (texte brut)</label>
+<textarea id="cv" placeholder="Collez ici le texte de votre CV"></textarea>
+<button id="go" type="button">Comparer</button>
+<div id="out" class="out"></div>
+</div>
+
+<h2>Comment fonctionne la vérification</h2>
+<p>Les mots sont mis en minuscules et sans accents : « géré » correspond à « gere ». Les mots courants (le, et, avec, pour, und, para...) sont écartés, ainsi que les nombres. Deux mots comptent comme une seule expression seulement si l'offre répète cette paire exacte au moins deux fois, par exemple « gestion de projet ». Un mot qui n'apparaît que dans une telle paire n'est pas recompté seul.</p>
+<p><b>Aucun score n'est inventé.</b> Vous obtenez une liste simple que vous vérifiez à l'œil. Un terme manquant est une piste, pas un ordre : ajoutez-le seulement là où c'est vrai. Écrire une compétence que vous n'avez pas se découvre en entretien.</p>
+<p><b>Où placer un terme manquant.</b> Une vraie compétence va dans la section Compétences et, mieux encore, dans le détail du poste où vous l'avez utilisée. Un outil que vous avez utilisé a sa place dans la ligne d'expérience qui cite le résultat obtenu avec lui.</p>
+
+<div class="app">
+<p><b>Sur votre téléphone ?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;hl=fr&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dresume-keyword-checker-fr">Resume Builder pour Android</a> intègre la même comparaison : collez l'offre, voyez les termes manquants section par section de votre CV et corrigez-les avant d'exporter le PDF. Sans compte, et le texte ne quitte jamais le téléphone.</p>
+</div>
+<p class="note">Créé par Play3rs. Cette page ne stocke rien et n'envoie rien : la comparaison se fait dans votre navigateur.</p>
+</main>
+<script>
+// same logic as the app (lib/services/job_match.dart: normalize, tokens, compare)
+const STOP=new Set(['ability','able','about','across','afin','ainsi','all','alla','als','also','and','annee','annees','anni','anos','ans','any','apply','are','auch','auf','aufgaben','aus','aux','avec','avez','avoir','azienda','based','been','bei','being','between','both','but','can','candidate','ces','cette','che','chez','com','comme','como','company','con','dans','das','dei','del','della','delle','dem','den','der','des','die','donc','dos','durch','each','ein','eine','einen','einer','empresa','entre','entreprise','equipe','equipo','eres','erfahrung','est','etc','etre','excellent','experience','experiencia','for','from','fur','get','gli','good','has','have','help','how','ihr','ihre','including','into','ist','its','jahre','job','join','las','lavoro','les','leur','leurs','like','looking','los','mais','make','may','mission','missions','mit','more','must','nach','need','needs','nel','nella','new','nicht','nos','not','notre','nous','nuestra','nuestro','oder','offer','one','other','our','out','over','par','para','per','plus','por','position','poste','pour','preferred','profil','puesto','que','qui','required','requirements','responsibilities','role','sein','ser','sera','serez','ses','seu','should','sie','sind','skills','son','sono','sont','sowie','stelle','strong','sua','such','sur','sus','team','than','that','the','their','them','these','they','this','those','three','through','tous','tout','toute','trabajo','travail','tus','two','uber','uma','una','und','under','une','unser','unsere','unternehmen','use','using','voce','von','vos','votre','vous','want','was','well','werden','were','what','when','where','which','while','who','will','wir','wird','with','within','work','working','would','year','years','you','your','zum','zur']);
+const KEEP=new Set(['ai','ui','ux','qa','hr','it','bi','go','c#','c++','r']);
+const FOLD={'à':'a','á':'a','â':'a','ã':'a','ä':'a','å':'a','ç':'c','è':'e','é':'e','ê':'e','ë':'e','ì':'i','í':'i','î':'i','ï':'i','ñ':'n','ò':'o','ó':'o','ô':'o','õ':'o','ö':'o','ù':'u','ú':'u','û':'u','ü':'u','ý':'y','ß':'ss','œ':'oe','æ':'ae'};
+const MAX=40;
+function norm(s){let o='';for(const c of s.toLowerCase())o+=(FOLD[c]!==undefined?FOLD[c]:c);return o}
+function tokens(t){const out=[];const re=/[\p{L}\p{N}][\p{L}\p{N}+#.\-]*/gu;let m;const n=norm(t);while((m=re.exec(n))){let w=m[0];while(w.length&&(w.endsWith('.')||w.endsWith('-')))w=w.slice(0,-1);if(w)out.push(w)}return out}
+function kept(w){if(STOP.has(w))return false;if([...w].length<=2)return KEEP.has(w);return isNaN(Number(w))}
+function compare(ad,cv){
+ const toks=tokens(ad),count=new Map(),first=new Map();
+ const add=(t,i)=>{count.set(t,(count.get(t)||0)+1);if(!first.has(t))first.set(t,i)};
+ for(let i=0;i<toks.length;i++){
+  if(kept(toks[i]))add(toks[i],i);
+  if(i+1<toks.length&&kept(toks[i])&&kept(toks[i+1]))add(toks[i]+' '+toks[i+1],i);
+ }
+ for(const [t,n] of [...count]){if(t.includes(' ')&&n<2)count.delete(t)}
+ const pairs=[...count.keys()].filter(t=>t.includes(' '));
+ for(const p of pairs){for(const w of p.split(' ')){const left=(count.get(w)||0)-count.get(p);if(left>0)count.set(w,left);else count.delete(w)}}
+ const ord=[...count.keys()].sort((a,b)=>{const c=count.get(b)-count.get(a);return c!==0?c:first.get(a)-first.get(b)}).slice(0,MAX);
+ const padded=' '+tokens(cv).join(' ')+' ';
+ return ord.map(t=>({t,n:count.get(t),ok:padded.includes(' '+t+' ')}));
+}
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function run(){
+ const r=compare($('ad').value,$('cv').value);
+ if(!r.length){$('out').innerHTML='<p class="note">Collez une offre pour voir ses termes clés.</p>';return}
+ const miss=r.filter(x=>!x.ok),cov=r.filter(x=>x.ok);
+ const chips=(a,c)=>a.map(x=>`<span class="${c}">${esc(x.t)} ×${x.n}</span>`).join('')||'<span>aucun</span>';
+ $('out').innerHTML=`<p><b>${cov.length}</b> des ${r.length} premiers termes de l'offre figurent dans votre CV, <b class="bad">${miss.length}</b> manquent.</p><h2 style="font-size:18px">Absents de votre CV</h2><div class="chips">${chips(miss,'m')}</div><h2 style="font-size:18px">Déjà dans votre CV</h2><div class="chips">${chips(cov,'c')}</div><p class="note">×N indique combien de fois l'offre emploie le terme.</p>`;
+}
+$('go').addEventListener('click',run);
+</script>
+</body></html>
