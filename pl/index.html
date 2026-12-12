@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CV w formacie A4 czy Letter: jaki format papieru w danym kraju</title>
+<meta name="description" content="Wybierz kraj, w którym aplikujesz, i sprawdź, czy CV ma być w formacie A4 czy Letter (Stany Zjednoczone, Kanada), ile stron i czy ze zdjęciem. Oblicz, ile się zmniejszy lub zostanie ucięte przy druku w drugim formacie. Za darmo.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/pl/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/resume-paper-size-by-country/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/resume-paper-size-by-country/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://ricco020.github.io/resume-paper-size-by-country/pt/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/resume-paper-size-by-country/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/resume-paper-size-by-country/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/resume-paper-size-by-country/it/">
+<link rel="alternate" hreflang="nl" href="https://ricco020.github.io/resume-paper-size-by-country/nl/">
+<link rel="alternate" hreflang="pl" href="https://ricco020.github.io/resume-paper-size-by-country/pl/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/resume-paper-size-by-country/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:780px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h1 span{color:var(--accent)}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;display:block;margin:10px 0 4px}
+select,input{width:100%;font:inherit;padding:10px;border:1.5px solid var(--ink);background:#fff}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding:7px 0}
+.row b{font-family:"IBM Plex Mono",monospace;font-weight:500;text-align:right}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Fraunces,serif}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<h1>Format papieru CV <span>według kraju</span></h1>
+<p class="lead">W Stanach Zjednoczonych i Kanadzie rekruterzy drukują i przeglądają CV w formacie Letter (8,5 x 11 in). Prawie cała reszta świata, w tym Polska, używa A4 (210 x 297 mm). CV w złym formacie otworzy się normalnie, ale wydrukuje się z uciętymi marginesami albo pomniejszonym tekstem. Wybierz kraj, w którym aplikujesz:</p>
+
+<div class="card">
+<label for="c">Kraj, w którym aplikujesz</label>
+<select id="c"></select>
+<div id="out"></div>
+</div>
+
+<h2>Czy mój plik dobrze się wydrukuje w drugim formacie?</h2>
+<p>Drukarki zwykle dopasowują stronę do papieru. Wpisz marginesy swojego PDF, aby zobaczyć, ile zmniejszy się tekst albo co zostanie ucięte bez dopasowania.</p>
+<div class="card">
+<label for="src">Mój PDF jest w formacie</label>
+<select id="src"><option value="a4">A4 (210 x 297 mm)</option><option value="letter">Letter (215,9 x 279,4 mm)</option></select>
+<div class="two">
+<div><label for="mt">Margines górny i dolny (mm)</label><input id="mt" type="number" min="0" max="60" value="15"></div>
+<div><label for="ml">Margines lewy i prawy (mm)</label><input id="ml" type="number" min="0" max="60" value="15"></div>
+</div>
+<div id="out2"></div>
+</div>
+
+<h2>Oba formaty obok siebie</h2>
+<table>
+<tr><th></th><th>Letter</th><th>A4</th></tr>
+<tr><td>Szerokość</td><td>8,5 in, 215,9 mm</td><td>8,27 in, 210 mm</td></tr>
+<tr><td>Wysokość</td><td>11 in, 279,4 mm</td><td>11,69 in, 297 mm</td></tr>
+<tr><td>Główne kraje</td><td>Stany Zjednoczone, Kanada, Meksyk, Filipiny, duża część Ameryki Środkowej, Kolumbia, Chile, Wenezuela</td><td>Wielka Brytania, Irlandia, cała Europa, Indie, Australia, Nowa Zelandia, Bliski Wschód, Afryka, większość Azji i Ameryki Południowej</td></tr>
+</table>
+<p class="note">A4 jest o 17,6 mm wyższy i o 5,9 mm węższy niż Letter. „Dopasuj do strony” zmniejsza stronę A4 do 94,1 % na papierze Letter (ogranicza wysokość), a stronę Letter do 97,3 % na A4 (ogranicza szerokość). Normy: <a href="https://www.iso.org/standard/36631.html">ISO 216</a> dla A4, ANSI/ASME Y14.1 dla Letter. Zwyczaje dotyczące CV poniżej to powszechna praktyka, a nie prawo: jeśli ogłoszenie wymaga czegoś innego, trzymaj się ogłoszenia.</p>
+
+<h2>Szybkie zasady, które chronią CV przed odrzuceniem</h2>
+<ul>
+<li>Wysyłaj PDF, a nie plik Word, chyba że ogłoszenie prosi o Word: układ wygląda tak samo na każdym ekranie.</li>
+<li>Aplikujesz z zagranicy do pracodawcy w Stanach Zjednoczonych lub Kanadzie? Przejdź na Letter i zmieść się na jednej stronie, chyba że masz wiele lat doświadczenia.</li>
+<li>Aplikujesz do Europy z Ameryki Północnej? Przejdź na A4. W Niemczech, Austrii i Szwajcarii zdjęcie jest nadal powszechne, w Wielkiej Brytanii i Irlandii go nie dodawaj.</li>
+<li>Zostaw marginesy co najmniej 12 mm (około 0,5 in): treść przetrwa druk w obu formatach.</li>
+</ul>
+
+<p>Jedna strona czy dwie? <a href="../one-page/">Sprawdź limit dla etapu kariery i kraju</a> (po angielsku).</p>
+<p>Aplikujesz na konkretne ogłoszenie? <a href="../resume-keyword-checker/">Sprawdź, których słów kluczowych z ogłoszenia brakuje w CV</a> (po angielsku).</p>
+<p>Potrzebujesz listu do CV? <a href="../cover-letter-builder/">Napisz list motywacyjny w trzech akapitach albo list polecający</a> (po angielsku).</p>
+<div class="app">
+<p><b>Piszesz CV na telefonie?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;hl=pl&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dpaper-size-pl">Resume Builder na Androida</a> pyta, w jakim kraju aplikujesz, i ustawia Letter dla Stanów Zjednoczonych i Kanady, A4 w pozostałych krajach, ze sprawdzeniem liczby stron przed eksportem PDF. Bez konta, a pisanie działa offline.</p>
+</div>
+<p class="note">Stworzone przez Play3rs. Ta strona niczego nie zapisuje i niczego nie wysyła.</p>
+</main>
+<script>
+// paper: L = Letter, A = A4 ; pages: usual length ; photo: usual custom
+const C=[["Stany Zjednoczone", "L", "1 strona (2 przy ponad 10 latach doświadczenia)", "Bez zdjęcia (praktyka antydyskryminacyjna)"], ["Kanada", "L", "1-2 strony", "Bez zdjęcia"], ["Meksyk", "L", "1-2 strony", "Zdjęcie czasem wymagane, opcjonalne"], ["Filipiny", "L", "1-2 strony", "Zdjęcie powszechne"], ["Kolumbia", "L", "1-2 strony", "Zdjęcie powszechne"], ["Chile", "L", "1-2 strony", "Zdjęcie powszechne, opcjonalne"], ["Wielka Brytania", "A", "2 strony", "Bez zdjęcia"], ["Irlandia", "A", "2 strony", "Bez zdjęcia"], ["Niemcy", "A", "1-2 strony (Lebenslauf)", "Zdjęcie powszechne, opcjonalne"], ["Austria", "A", "1-2 strony", "Zdjęcie powszechne, opcjonalne"], ["Szwajcaria", "A", "1-2 strony", "Zdjęcie powszechne"], ["Francja", "A", "1 strona (2 dla doświadczonych)", "Zdjęcie opcjonalne"], ["Hiszpania", "A", "1-2 strony", "Zdjęcie powszechne, opcjonalne"], ["Włochy", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Holandia", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Belgia", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Portugalia", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Polska", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Szwecja", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Indie", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Australia", "A", "2-3 strony", "Bez zdjęcia"], ["Nowa Zelandia", "A", "2 strony", "Bez zdjęcia"], ["Zjednoczone Emiraty Arabskie", "A", "1-2 strony", "Zdjęcie powszechne"], ["Arabia Saudyjska", "A", "1-2 strony", "Zdjęcie powszechne"], ["Brazylia", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Argentyna", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Republika Południowej Afryki", "A", "2 strony", "Zdjęcie opcjonalne"], ["Singapur", "A", "1-2 strony", "Zdjęcie opcjonalne"], ["Japonia", "A", "Standardowy formularz rirekisho albo 1-2 strony", "Zdjęcie wymagane w rirekisho"], ["Chiny", "A", "1-2 strony", "Zdjęcie powszechne"]];
+const P={L:"Letter, 8,5 x 11 in (215,9 x 279,4 mm)",A:"A4, 210 x 297 mm (8,27 x 11,69 in)"};
+const c=document.getElementById('c');
+C.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=x[0];c.appendChild(o)});
+function row(k,v,cl){return '<div class="row"><span>'+k+'</span><b'+(cl?' class="'+cl+'"':'')+'>'+v+'</b></div>'}
+function show(){const x=C[c.value];document.getElementById('out').innerHTML=row("Format papieru",P[x[1]],'ok')+row("Typowa długość",x[2])+row("Zdjęcie",x[3])+row("Marginesy","12-25 mm (0,5-1 in)");}
+c.onchange=show;show();
+const S={a4:[210,297],letter:[215.9,279.4]};
+function fit(){
+ const s=document.getElementById('src').value,d=s==='a4'?'letter':'a4';
+ const mt=Math.max(0,+document.getElementById('mt').value||0),ml=Math.max(0,+document.getElementById('ml').value||0);
+ const [sw,sh]=S[s],[dw,dh]=S[d];
+ const k=Math.min(dw/sw,dh/sh),pct=(k*100).toFixed(1);
+ const fs=(10*k).toFixed(1);
+ // no scaling: page centred, overflow cut from each side
+ const cutV=Math.max(0,(sh-dh)/2-mt),cutH=Math.max(0,(sw-dw)/2-ml);
+ const name=d==='a4'?'A4':"Letter";
+ let h=row("Dopasowanie do strony "+name,pct.replace('.',',')+' %'+" (tekst 10 pt drukuje się jako "+fs.replace('.',',')+" pt)",k>0.95?'ok':'');
+ h+=row("Rzeczywisty rozmiar, góra i dół",cutV>0?cutV.toFixed(1).replace('.',',')+" mm tekstu uciętego z każdej strony":"nic nie ucięte",cutV>0?'bad':'ok');
+ h+=row("Rzeczywisty rozmiar, lewo i prawo",cutH>0?cutH.toFixed(1).replace('.',',')+" mm tekstu uciętego z każdej strony":"nic nie ucięte",cutH>0?'bad':'ok');
+ document.getElementById('out2').innerHTML=h;
+}
+['src','mt','ml'].forEach(i=>document.getElementById(i).oninput=fit);fit();
+</script>
+</body>
+</html>

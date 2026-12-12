@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cv op A4 of Letter-formaat: welk papierformaat per land</title>
+<meta name="description" content="Kies het land waar je solliciteert en zie of je cv op A4 of op Letter (Verenigde Staten, Canada) hoort, hoeveel pagina’s en of er een foto bij moet. Bereken hoeveel het verkleint of wegvalt bij afdrukken op het andere formaat. Gratis.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/nl/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/resume-paper-size-by-country/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/resume-paper-size-by-country/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://ricco020.github.io/resume-paper-size-by-country/pt/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/resume-paper-size-by-country/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/resume-paper-size-by-country/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/resume-paper-size-by-country/it/">
+<link rel="alternate" hreflang="nl" href="https://ricco020.github.io/resume-paper-size-by-country/nl/">
+<link rel="alternate" hreflang="pl" href="https://ricco020.github.io/resume-paper-size-by-country/pl/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/resume-paper-size-by-country/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:780px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h1 span{color:var(--accent)}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;display:block;margin:10px 0 4px}
+select,input{width:100%;font:inherit;padding:10px;border:1.5px solid var(--ink);background:#fff}
+.row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding:7px 0}
+.row b{font-family:"IBM Plex Mono",monospace;font-weight:500;text-align:right}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Fraunces,serif}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<h1>Papierformaat van je cv <span>per land</span></h1>
+<p class="lead">In de Verenigde Staten en Canada printen en bekijken recruiters op Letter (8,5 x 11 in). Bijna de rest van de wereld, Nederland en België inbegrepen, gebruikt A4 (210 x 297 mm). Een cv op het verkeerde formaat opent gewoon, maar wordt afgedrukt met afgesneden marges of verkleinde tekst. Kies het land waar je solliciteert:</p>
+
+<div class="card">
+<label for="c">Land waar je solliciteert</label>
+<select id="c"></select>
+<div id="out"></div>
+</div>
+
+<h2>Wordt mijn bestand goed afgedrukt op het andere formaat?</h2>
+<p>Printers passen de pagina meestal aan het papier aan. Vul de marges van je pdf in om te zien hoeveel de tekst verkleint, of wat er wegvalt zonder aanpassing.</p>
+<div class="card">
+<label for="src">Mijn pdf staat op</label>
+<select id="src"><option value="a4">A4 (210 x 297 mm)</option><option value="letter">Letter (215,9 x 279,4 mm)</option></select>
+<div class="two">
+<div><label for="mt">Marge boven en onder (mm)</label><input id="mt" type="number" min="0" max="60" value="15"></div>
+<div><label for="ml">Marge links en rechts (mm)</label><input id="ml" type="number" min="0" max="60" value="15"></div>
+</div>
+<div id="out2"></div>
+</div>
+
+<h2>De twee formaten naast elkaar</h2>
+<table>
+<tr><th></th><th>Letter</th><th>A4</th></tr>
+<tr><td>Breedte</td><td>8,5 in, 215,9 mm</td><td>8,27 in, 210 mm</td></tr>
+<tr><td>Hoogte</td><td>11 in, 279,4 mm</td><td>11,69 in, 297 mm</td></tr>
+<tr><td>Belangrijkste landen</td><td>Verenigde Staten, Canada, Mexico, Filipijnen, groot deel van Midden-Amerika, Colombia, Chili, Venezuela</td><td>Verenigd Koninkrijk, Ierland, heel Europa, India, Australië, Nieuw-Zeeland, Midden-Oosten, Afrika, het grootste deel van Azië en Zuid-Amerika</td></tr>
+</table>
+<p class="note">A4 is 17,6 mm hoger en 5,9 mm smaller dan Letter. ‘Aanpassen aan pagina’ verkleint een A4-pagina tot 94,1 % op Letter (de hoogte beperkt) en een Letter-pagina tot 97,3 % op A4 (de breedte beperkt). Normen: <a href="https://www.iso.org/standard/36631.html">ISO 216</a> voor A4, ANSI/ASME Y14.1 voor Letter. De cv-gewoonten hieronder zijn gangbare praktijk, geen wet: vraagt de vacature iets anders, volg dan de vacature.</p>
+
+<h2>Snelle regels die een afgewezen cv voorkomen</h2>
+<ul>
+<li>Stuur een pdf, geen Word-bestand, tenzij de vacature om Word vraagt: de opmaak blijft op elk scherm gelijk.</li>
+<li>Solliciteer je vanuit het buitenland bij een werkgever in de Verenigde Staten of Canada? Stap over op Letter en blijf op één pagina, tenzij je veel jaren ervaring hebt.</li>
+<li>Solliciteer je vanuit Noord-Amerika in Europa? Stap over op A4. In Duitsland, Oostenrijk en Zwitserland is een foto nog gebruikelijk, in het Verenigd Koninkrijk en Ierland laat je hem weg.</li>
+<li>Houd marges van minstens 12 mm (ongeveer 0,5 in): dan overleeft de inhoud het afdrukken op beide formaten.</li>
+</ul>
+
+<p>Eén pagina of twee? <a href="../one-page/">Bekijk de grens per carrièrefase en land</a> (in het Engels).</p>
+<p>Solliciteer je op een bepaalde vacature? <a href="../resume-keyword-checker/">Controleer welke trefwoorden uit de vacature in je cv ontbreken</a> (in het Engels).</p>
+<p>Heb je de begeleidende brief nodig? <a href="../cover-letter-builder/">Schrijf een sollicitatiebrief in drie alinea’s of een aanbevelingsbrief</a> (in het Engels).</p>
+<div class="app">
+<p><b>Schrijf je je cv op je telefoon?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;hl=nl&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dpaper-size-nl">Resume Builder voor Android</a> vraagt in welk land je solliciteert en zet Letter voor de Verenigde Staten en Canada, A4 elders, met een paginacontrole voor de pdf-export. Zonder account, en schrijven werkt offline.</p>
+</div>
+<p class="note">Gemaakt door Play3rs. Deze pagina slaat niets op en verstuurt niets.</p>
+</main>
+<script>
+// paper: L = Letter, A = A4 ; pages: usual length ; photo: usual custom
+const C=[["Verenigde Staten", "L", "1 pagina (2 bij meer dan 10 jaar ervaring)", "Geen foto (praktijk tegen discriminatie)"], ["Canada", "L", "1 tot 2 pagina’s", "Geen foto"], ["Mexico", "L", "1 tot 2 pagina’s", "Foto soms gevraagd, optioneel"], ["Filipijnen", "L", "1 tot 2 pagina’s", "Foto gebruikelijk"], ["Colombia", "L", "1 tot 2 pagina’s", "Foto gebruikelijk"], ["Chili", "L", "1 tot 2 pagina’s", "Foto gebruikelijk, optioneel"], ["Verenigd Koninkrijk", "A", "2 pagina’s", "Geen foto"], ["Ierland", "A", "2 pagina’s", "Geen foto"], ["Duitsland", "A", "1 tot 2 pagina’s (Lebenslauf)", "Foto gebruikelijk, optioneel"], ["Oostenrijk", "A", "1 tot 2 pagina’s", "Foto gebruikelijk, optioneel"], ["Zwitserland", "A", "1 tot 2 pagina’s", "Foto gebruikelijk"], ["Frankrijk", "A", "1 pagina (2 voor een senior profiel)", "Foto optioneel"], ["Spanje", "A", "1 tot 2 pagina’s", "Foto gebruikelijk, optioneel"], ["Italië", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["Nederland", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["België", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["Portugal", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["Polen", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["Zweden", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["India", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["Australië", "A", "2 tot 3 pagina’s", "Geen foto"], ["Nieuw-Zeeland", "A", "2 pagina’s", "Geen foto"], ["Verenigde Arabische Emiraten", "A", "1 tot 2 pagina’s", "Foto gebruikelijk"], ["Saoedi-Arabië", "A", "1 tot 2 pagina’s", "Foto gebruikelijk"], ["Brazilië", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["Argentinië", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["Zuid-Afrika", "A", "2 pagina’s", "Foto optioneel"], ["Singapore", "A", "1 tot 2 pagina’s", "Foto optioneel"], ["Japan", "A", "Standaardformulier rirekisho of 1 tot 2 pagina’s", "Foto verwacht op de rirekisho"], ["China", "A", "1 tot 2 pagina’s", "Foto gebruikelijk"]];
+const P={L:"Letter, 8,5 x 11 in (215,9 x 279,4 mm)",A:"A4, 210 x 297 mm (8,27 x 11,69 in)"};
+const c=document.getElementById('c');
+C.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=x[0];c.appendChild(o)});
+function row(k,v,cl){return '<div class="row"><span>'+k+'</span><b'+(cl?' class="'+cl+'"':'')+'>'+v+'</b></div>'}
+function show(){const x=C[c.value];document.getElementById('out').innerHTML=row("Papierformaat",P[x[1]],'ok')+row("Gebruikelijke lengte",x[2])+row("Foto",x[3])+row("Marges","12-25 mm (0,5-1 in)");}
+c.onchange=show;show();
+const S={a4:[210,297],letter:[215.9,279.4]};
+function fit(){
+ const s=document.getElementById('src').value,d=s==='a4'?'letter':'a4';
+ const mt=Math.max(0,+document.getElementById('mt').value||0),ml=Math.max(0,+document.getElementById('ml').value||0);
+ const [sw,sh]=S[s],[dw,dh]=S[d];
+ const k=Math.min(dw/sw,dh/sh),pct=(k*100).toFixed(1);
+ const fs=(10*k).toFixed(1);
+ // no scaling: page centred, overflow cut from each side
+ const cutV=Math.max(0,(sh-dh)/2-mt),cutH=Math.max(0,(sw-dw)/2-ml);
+ const name=d==='a4'?'A4':"Letter";
+ let h=row("Aangepast aan pagina op "+name,pct.replace('.',',')+' %'+" (tekst van 10 pt wordt afgedrukt op "+fs.replace('.',',')+" pt)",k>0.95?'ok':'');
+ h+=row("Werkelijke grootte, boven en onder",cutV>0?cutV.toFixed(1).replace('.',',')+" mm tekst weggevallen per kant":"niets weggevallen",cutV>0?'bad':'ok');
+ h+=row("Werkelijke grootte, links en rechts",cutH>0?cutH.toFixed(1).replace('.',',')+" mm tekst weggevallen per kant":"niets weggevallen",cutH>0?'bad':'ok');
+ document.getElementById('out2').innerHTML=h;
+}
+['src','mt','ml'].forEach(i=>document.getElementById(i).oninput=fit);fit();
+</script>
+</body>
+</html>
