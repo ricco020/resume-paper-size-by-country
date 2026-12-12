@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lettera di presentazione in 3 paragrafi: gratis e privata (anche lettera di referenze)</title>
+<meta name="description" content="Scrivi una lettera di presentazione in tre brevi paragrafi: apertura, perché tu, chiusura. Anteprima in tempo reale, conteggio delle parole, controllo che posizione e azienda siano nominate. Crea anche una lettera di referenze. Tutto avviene nel tuo browser.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/it/"><link rel="alternate" hreflang="fr" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/fr/"><link rel="alternate" hreflang="pt" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/pt/"><link rel="alternate" hreflang="es" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/es/"><link rel="alternate" hreflang="de" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/de/"><link rel="alternate" hreflang="it" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/it/"><link rel="alternate" hreflang="en" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/"><link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;font-size:14px;display:block;margin:12px 0 4px}
+.hint{font-size:13px;opacity:.8;margin:2px 0 0}
+input,textarea{width:100%;font:15px/1.45 "IBM Plex Sans",sans-serif;padding:10px;border:1.5px solid var(--ink);background:#fff}
+textarea{min-height:90px;resize:vertical}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.sheet{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08);padding:28px 30px;font:14px/1.55 Georgia,serif;min-height:420px;white-space:pre-wrap}
+.tabs button,.act button{font:600 15px "IBM Plex Sans",sans-serif;padding:8px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;margin:0 6px 6px 0}
+.tabs button[aria-pressed=true],.act button.p{background:var(--accent);color:#fff}
+.checks{list-style:none;padding:0;margin:14px 0 0;font-size:15px}
+.checks li{border-bottom:1px dashed var(--line);padding:5px 0}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<p class="note"><a href="../../">Formato carta del CV per paese</a> · <a href="../../one-page/">Una pagina o due?</a> · <a href="../../resume-keyword-checker/">Controllo parole chiave</a> · Lettera di presentazione · <a href="../" hreflang="en">Versione inglese</a></p>
+<h1>Una lettera di presentazione in <em>tre paragrafi</em></h1>
+<p class="lead">La maggior parte delle lettere di presentazione è troppo lunga e ripete il CV. Questo generatore mantiene la struttura che un selezionatore legge in meno di un minuto: per quale posizione ti candidi e perché sei adatto, due o tre fatti in linea con l’annuncio, una chiusura breve. Passa alla <b>lettera di referenze</b> quando scrivi per un’altra persona.</p>
+
+<div class="card">
+<div class="tabs"><button id="tCover" type="button" aria-pressed="true">Lettera di presentazione</button><button id="tReco" type="button" aria-pressed="false">Lettera di referenze</button></div>
+<div class="cols">
+<div>
+<label for="me">Il tuo nome e i tuoi contatti</label><input id="me" placeholder="Giulia Rossi · giulia@esempio.it · 347 123 4567">
+<label for="f0" id="l0"></label><input id="f0">
+<label for="f1" id="l1"></label><input id="f1">
+<label for="f2" id="l2"></label><textarea id="f2"></textarea><p class="hint" id="h2"></p>
+<label for="f3" id="l3"></label><textarea id="f3" style="min-height:130px"></textarea><p class="hint" id="h3"></p>
+<label for="f4" id="l4"></label><textarea id="f4"></textarea><p class="hint" id="h4"></p>
+</div>
+<div>
+<div class="sheet" id="sheet"></div>
+<ul class="checks" id="checks"></ul>
+<div class="act" style="margin-top:12px"><button class="p" id="copy" type="button">Copia il testo</button><button id="dl" type="button">Scarica .txt</button></div>
+</div>
+</div>
+</div>
+
+<h2>Perché tre paragrafi</h2>
+<p>Il CV elenca già le tue esperienze. La lettera ha un solo compito: collegarne due o tre a <b>questo</b> annuncio. Per questo l’apertura nomina la posizione e l’azienda (una lettera generica si nota subito), il blocco centrale riporta fatti con un risultato quando ce l’hai («errori di fatturazione ridotti del 30 %» vale più di «preciso»), e la chiusura ringrazia chi legge e dice che sei disponibile per un colloquio. Il tutto sta comodamente in una pagina.</p>
+<p><b>Lunghezza.</b> Il conteggio delle parole si aggiorna mentre scrivi. Gli esempi dietro «Riempi con un esempio» hanno circa 100 parole di testo, abbastanza quando ogni frase porta un fatto. Il generatore non blocca un testo più lungo: segnala la lettera quando il testo supera le 400 parole e una pagina stampata in carattere normale diventa piena.</p>
+<p><b>Lettera di referenze.</b> Gli stessi tre blocchi con un altro contenuto: come conosci la persona (il tuo ruolo, il suo, per quanto tempo), due o tre esempi concreti del suo lavoro e dei risultati, poi una raccomandazione chiara e la disponibilità a rispondere alle domande. Se non conosci il destinatario, «A chi di competenza» resta la formula abituale.</p>
+
+<div class="app">
+<p><b>Sul telefono?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;hl=it&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dcover-letter-builder-it">Resume Builder per Android</a> ha gli stessi tre blocchi con gli stessi suggerimenti, riprende nome e contatti dal tuo CV ed esporta la lettera di presentazione o di referenze in PDF. Scrivere il CV e un modello sono gratis. L’esportazione PDF della lettera fa parte di Pro, insieme a tutti i modelli e alle esportazioni illimitate del CV.</p>
+</div>
+<p class="note">Fatto da Play3rs. Questa pagina non salva e non invia nulla: la lettera viene creata nel tuo browser.</p>
+</main>
+<script>
+// libelles tires de lib/l10n/app_it.arb (cles letter* et reco*)
+const MODES={
+ cover:{title:"Lettera di presentazione",f:["Azienda o destinatario", "Posizione per cui ti candidi", "1. Apertura", "2. Perché tu", "3. Chiusura"],
+  h:["", "", "Indica la posizione per cui ti candidi e il motivo principale per cui sei adatto.", "Due o tre fatti della tua esperienza in linea con il ruolo.", "Ringrazia chi legge e di' che sei disponibile per un colloquio."],
+  ex:["Northwind Logistica", "Coordinatore operativo", "Mi candido per la posizione di coordinatore operativo presso Northwind Logistica. Tre anni di pianificazione giornaliera presso uno spedizioniere regionale mi hanno insegnato a far viaggiare le spedizioni anche quando i piani cambiano.", "Da Brightline Trasporti pianificavo ogni giorno da 40 a 60 consegne su due magazzini.\nHo rivisto la checklist di consegna e i ritardi sono scesi dal 9 % al 4 % in sei mesi.\nHo formato quattro nuovi pianificatori sul software di gestione dei percorsi.", "Grazie per il tempo che mi dedicherà. Sarò lieto di spiegarle come posso aiutare il suo team e sono disponibile per una telefonata questa settimana."]},
+ reco:{title:"Lettera di referenze",f:["Destinatario (o: A chi di competenza)", "Persona che raccomandi", "1. Come la conosci", "2. I suoi punti di forza", "3. La tua raccomandazione"],
+  h:["", "", "Il tuo ruolo, il suo e per quanto tempo avete lavorato insieme.", "Due o tre esempi concreti del suo lavoro e dei risultati.", "Raccomandala in modo chiaro e offriti di rispondere alle domande."],
+  ex:["A chi di competenza", "Jordan Lee", "Ho diretto Jordan Lee per due anni come responsabile del team di assistenza di Brightline Trasporti, dove Jordan lavorava come addetto senior all’assistenza clienti.", "Jordan ha ridotto il nostro tempo medio di prima risposta da 11 ore a 3, riorganizzando la casella di posta condivisa.\nJordan ha scritto i 25 articoli di aiuto che ancora oggi rispondono alla maggior parte delle domande dei clienti.\nI nuovi colleghi chiedevano di affiancare Jordan più di chiunque altro nel team.", "Raccomando Jordan senza riserve per qualsiasi ruolo nel servizio clienti. Rispondo volentieri a ogni domanda via e-mail o telefono."]}
+};
+let mode='cover';
+const $=id=>document.getElementById(id);
+const words=s=>(s.trim().match(/\S+/g)||[]).length;
+const lines=s=>s.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+function setMode(m){
+ mode=m;const M=MODES[m];
+ $('tCover').setAttribute('aria-pressed',m==='cover');$('tReco').setAttribute('aria-pressed',m==='reco');
+ for(let i=0;i<5;i++){$('l'+i).textContent=M.f[i];$('f'+i).value='';$('f'+i).placeholder=M.ex[i].split('\n')[0];if($('h'+i))$('h'+i).textContent=M.h[i]}
+ render();
+}
+function fillExample(){const M=MODES[mode];for(let i=0;i<5;i++)$('f'+i).value=M.ex[i];if(!$('me').value)$('me').value="Giulia Rossi · giulia@esempio.it · 347 123 4567";render()}
+function build(){
+ const v=[0,1,2,3,4].map(i=>$('f'+i).value.trim()),me=$('me').value.trim();
+ const name=me.split('·')[0].trim();
+ const today=new Date().toLocaleDateString('it-IT',{year:'numeric',month:'long',day:'numeric'});
+ const out=[];
+ if(me)out.push(me,'');
+ out.push(today,'');
+ if(mode==='cover'){if(v[0])out.push(v[0],'');if(v[1])out.push("Oggetto: "+v[1],'');out.push("Gentile responsabile della selezione,",'')}
+ else{out.push(v[0]?v[0]+',':"A chi di competenza,",'');if(v[1])out.push("Oggetto: referenze per "+v[1],'')}
+ for(const p of [v[2],lines(v[3]).join(' '),v[4]])if(p)out.push(p,'');
+ out.push("Cordiali saluti,",name||'');
+ return {text:out.join('\n'),v};
+}
+function render(){
+ const {text,v}=build();$('sheet').textContent=text;
+ const body=words(v[2])+words(v[3])+words(v[4]);
+ const lc=s=>s.toLowerCase();
+ const facts=lines(v[3]).length;
+ const c=[];
+ if(mode==='cover'){
+  c.push([!!v[1]&&lc(v[2]).includes(lc(v[1])),"L’apertura nomina la posizione"+(v[1]?' ("'+v[1]+'")':'')]);
+  c.push([!!v[0]&&lc(v[2]).includes(lc(v[0])),"L’apertura nomina l’azienda"+(v[0]?' ("'+v[0]+'")':'')]);
+ }else{
+  c.push([!!v[1]&&lc(v[2]+' '+v[3]+' '+v[4]).includes(lc(v[1]).split(' ')[0]),"La lettera nomina la persona raccomandata"]);
+ }
+ c.push([facts>=2&&facts<=3,"Blocco centrale: "+facts+(facts===1?" fatto":" fatti")+" (obiettivo 2 o 3, uno per riga)"]);
+ c.push([/\d/.test(v[3]),"Il blocco centrale contiene almeno una cifra (un risultato, una quantità, una durata)"]);
+ c.push([!!v[4],"Paragrafo di chiusura scritto"]);
+ c.push([body>0&&body<=400,"Testo: "+body+" parole"+(body>400?" (oltre 400: probabilmente supera una pagina)":'')]);
+ $('checks').innerHTML=c.map(([ok,t])=>`<li><span class="${ok?'ok':'bad'}">${ok?'✓':'○'}</span> ${t.replace(/[&<>]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[x]))}</li>`).join('');
+ return c;
+}
+$('tCover').onclick=()=>setMode('cover');$('tReco').onclick=()=>setMode('reco');
+for(const id of ['me','f0','f1','f2','f3','f4'])$(id).addEventListener('input',render);
+$('copy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(build().text);$('copy').textContent="Copiato";setTimeout(()=>$('copy').textContent="Copia il testo",1500)};
+$('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([build().text],{type:'text/plain'}));a.download=(mode==='cover'?"lettera-di-presentazione":"lettera-di-referenze")+'.txt';a.click()};
+setMode('cover');
+const ex=document.createElement('button');ex.type='button';ex.textContent="Riempi con un esempio";ex.onclick=fillExample;document.querySelector('.tabs').appendChild(ex);
+</script>
+</body></html>
