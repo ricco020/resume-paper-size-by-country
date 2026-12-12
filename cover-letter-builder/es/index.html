@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carta de presentación en 3 párrafos: gratis y privada (y carta de recomendación)</title>
+<meta name="description" content="Escribe una carta de presentación en tres párrafos cortos: apertura, por qué tú, cierre. Vista previa en directo, recuento de palabras, comprueba que se nombran el puesto y la empresa. También hace cartas de recomendación. Todo se queda en tu navegador.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/es/"><link rel="alternate" hreflang="fr" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/fr/"><link rel="alternate" hreflang="pt" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/pt/"><link rel="alternate" hreflang="es" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/es/"><link rel="alternate" hreflang="de" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/de/"><link rel="alternate" hreflang="en" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/"><link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;font-size:14px;display:block;margin:12px 0 4px}
+.hint{font-size:13px;opacity:.8;margin:2px 0 0}
+input,textarea{width:100%;font:15px/1.45 "IBM Plex Sans",sans-serif;padding:10px;border:1.5px solid var(--ink);background:#fff}
+textarea{min-height:90px;resize:vertical}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.sheet{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08);padding:28px 30px;font:14px/1.55 Georgia,serif;min-height:420px;white-space:pre-wrap}
+.tabs button,.act button{font:600 15px "IBM Plex Sans",sans-serif;padding:8px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;margin:0 6px 6px 0}
+.tabs button[aria-pressed=true],.act button.p{background:var(--accent);color:#fff}
+.checks{list-style:none;padding:0;margin:14px 0 0;font-size:15px}
+.checks li{border-bottom:1px dashed var(--line);padding:5px 0}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<p class="note"><a href="../../">Tamaño de papel del CV por país</a> · <a href="../../one-page/">¿Una página o dos?</a> · <a href="../../resume-keyword-checker/">Comprobador de palabras clave</a> · Carta de presentación · <a href="../" hreflang="en">English version</a></p>
+<h1>Una carta de presentación en <em>tres párrafos</em></h1>
+<p class="lead">La mayoría de las cartas de presentación son demasiado largas y repiten el currículum. Este generador mantiene la estructura que un reclutador lee en menos de un minuto: a qué puesto te postulas y por qué encajas, dos o tres datos que coinciden con el anuncio, un cierre breve. Cambia a <b>carta de recomendación</b> si escribes por otra persona.</p>
+
+<div class="card">
+<div class="tabs"><button id="tCover" type="button" aria-pressed="true">Carta de presentación</button><button id="tReco" type="button" aria-pressed="false">Carta de recomendación</button></div>
+<div class="cols">
+<div>
+<label for="me">Tu nombre y datos de contacto</label><input id="me" placeholder="Lucía Martín · lucia@ejemplo.es · 600 123 456">
+<label for="f0" id="l0"></label><input id="f0">
+<label for="f1" id="l1"></label><input id="f1">
+<label for="f2" id="l2"></label><textarea id="f2"></textarea><p class="hint" id="h2"></p>
+<label for="f3" id="l3"></label><textarea id="f3" style="min-height:130px"></textarea><p class="hint" id="h3"></p>
+<label for="f4" id="l4"></label><textarea id="f4"></textarea><p class="hint" id="h4"></p>
+</div>
+<div>
+<div class="sheet" id="sheet"></div>
+<ul class="checks" id="checks"></ul>
+<div class="act" style="margin-top:12px"><button class="p" id="copy" type="button">Copiar texto</button><button id="dl" type="button">Descargar .txt</button></div>
+</div>
+</div>
+</div>
+
+<h2>Por qué tres párrafos</h2>
+<p>El currículum ya enumera tus empleos. La carta tiene una sola tarea: conectar dos o tres de ellos con <b>este</b> anuncio. Por eso la apertura nombra el puesto y la empresa (una carta genérica se detecta enseguida), el centro da datos con resultado cuando lo tienes ("reduje los errores de facturación un 30 %" vale más que "meticuloso"), y el cierre agradece al lector y dice que estás disponible para hablar. Cabe en una página con margen.</p>
+<p><b>Longitud.</b> El recuento de palabras aparece mientras escribes. Los ejemplos del botón "Rellenar con un ejemplo" tienen unas 100 palabras de cuerpo, suficiente cuando cada frase aporta un dato. El generador no bloquea un texto más largo: lo señala cuando el cuerpo pasa de 400 palabras, donde la carta empieza a apretar una página impresa con una fuente normal.</p>
+<p><b>Carta de recomendación.</b> Los mismos tres bloques con otro contenido: cómo conoces a la persona (tu cargo, el suyo, cuánto tiempo), dos o tres ejemplos concretos de su trabajo y resultados, y después una recomendación clara y el ofrecimiento de responder preguntas. Si no conoces al destinatario, "A quien corresponda" sigue siendo válido.</p>
+
+<div class="app">
+<p><b>¿En el móvil?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;hl=es&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dcover-letter-builder-es">Resume Builder para Android</a> tiene los mismos tres bloques con las mismas pistas, reutiliza el nombre y los datos de contacto de tu CV y exporta la carta de presentación o la de recomendación en PDF. Escribir el CV y una plantilla son gratis. La exportación de la carta en PDF forma parte de Pro, junto con todas las plantillas y exportaciones de CV ilimitadas.</p>
+</div>
+<p class="note">Hecho por Play3rs. Esta página no guarda ni envía nada: la carta se construye en tu navegador.</p>
+</main>
+<script>
+// libelles tires de lib/l10n/app_es.arb (cles letter* et reco*)
+const MODES={
+ cover:{title:"Carta de presentación",f:["Empresa o destinatario", "Puesto al que te postulas", "1. Apertura", "2. Por qué tú", "3. Cierre"],
+  h:["", "", "Indica el puesto al que te postulas y la razón principal por la que encajas.", "Dos o tres datos de tu experiencia que encajan con el puesto.", "Agradece al lector y di que estás disponible para hablar."],
+  ex:["Northwind Logística", "Coordinador de Operaciones", "Me postulo al puesto de Coordinador de Operaciones en Northwind Logística. Tres años gestionando el despacho diario de un transportista regional me enseñaron a mantener los envíos en marcha cuando los planes cambian.", "En Brightline Fletes programé de 40 a 60 entregas al día en dos almacenes.\nRehíce la lista de comprobación de entregas y los retrasos bajaron del 9 % al 4 % en seis meses.\nFormé a cuatro nuevos despachadores en el software de rutas.", "Gracias por leer mi candidatura. Me encantaría hablar de cómo puedo ayudar a su equipo y estoy disponible para una llamada esta semana."]},
+ reco:{title:"Carta de recomendación",f:["Destinatario (o: A quien corresponda)", "Persona que recomienda", "1. Cómo la conoce", "2. Sus fortalezas", "3. Su recomendación"],
+  h:["", "", "Su cargo, el suyo y cuánto tiempo trabajaron juntos.", "Dos o tres ejemplos concretos de su trabajo y resultados.", "Recomiéndela con claridad y ofrézcase a responder preguntas."],
+  ex:["A quien corresponda", "Jordan Lee", "Fui responsable de Jordan Lee durante dos años como jefe del equipo de soporte de Brightline Fletes, donde Jordan trabajaba como agente de soporte sénior.", "Jordan redujo nuestro tiempo medio de primera respuesta de 11 horas a 3 al reorganizar la bandeja compartida.\nJordan escribió los 25 artículos de ayuda que aún resuelven la mayoría de las dudas de clientes.\nLos nuevos empleados pedían acompañar a Jordan más que a nadie del equipo.", "Recomiendo a Jordan sin reservas para cualquier puesto de operaciones con clientes. Responderé encantado a preguntas por correo o teléfono."]}
+};
+let mode='cover';
+const $=id=>document.getElementById(id);
+const words=s=>(s.trim().match(/\S+/g)||[]).length;
+const lines=s=>s.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+function setMode(m){
+ mode=m;const M=MODES[m];
+ $('tCover').setAttribute('aria-pressed',m==='cover');$('tReco').setAttribute('aria-pressed',m==='reco');
+ for(let i=0;i<5;i++){$('l'+i).textContent=M.f[i];$('f'+i).value='';$('f'+i).placeholder=M.ex[i].split('\n')[0];if($('h'+i))$('h'+i).textContent=M.h[i]}
+ render();
+}
+function fillExample(){const M=MODES[mode];for(let i=0;i<5;i++)$('f'+i).value=M.ex[i];if(!$('me').value)$('me').value="Lucía Martín · lucia@ejemplo.es · 600 123 456";render()}
+function build(){
+ const v=[0,1,2,3,4].map(i=>$('f'+i).value.trim()),me=$('me').value.trim();
+ const name=me.split('·')[0].trim();
+ const today=new Date().toLocaleDateString('es-ES',{year:'numeric',month:'long',day:'numeric'});
+ const out=[];
+ if(me)out.push(me,'');
+ out.push(today,'');
+ if(mode==='cover'){if(v[0])out.push(v[0],'');if(v[1])out.push("Asunto: "+v[1],'');out.push("Estimados señores:",'')}
+ else{out.push(v[0]?v[0]+',':"A quien corresponda:",'');if(v[1])out.push("Asunto: recomendación de "+v[1],'')}
+ for(const p of [v[2],lines(v[3]).join(' '),v[4]])if(p)out.push(p,'');
+ out.push("Atentamente,",name||'');
+ return {text:out.join('\n'),v};
+}
+function render(){
+ const {text,v}=build();$('sheet').textContent=text;
+ const body=words(v[2])+words(v[3])+words(v[4]);
+ const lc=s=>s.toLowerCase();
+ const facts=lines(v[3]).length;
+ const c=[];
+ if(mode==='cover'){
+  c.push([!!v[1]&&lc(v[2]).includes(lc(v[1])),"La apertura nombra el puesto"+(v[1]?' ("'+v[1]+'")':'')]);
+  c.push([!!v[0]&&lc(v[2]).includes(lc(v[0])),"La apertura nombra la empresa"+(v[0]?' ("'+v[0]+'")':'')]);
+ }else{
+  c.push([!!v[1]&&lc(v[2]+' '+v[3]+' '+v[4]).includes(lc(v[1]).split(' ')[0]),"La carta nombra a la persona recomendada"]);
+ }
+ c.push([facts>=2&&facts<=3,"Bloque central: "+facts+(facts===1?" dato":" datos")+" (apunta a 2 o 3, uno por línea)"]);
+ c.push([/\d/.test(v[3]),"El bloque central contiene al menos una cifra (resultado, cantidad, duración)"]);
+ c.push([!!v[4],"Párrafo de cierre escrito"]);
+ c.push([body>0&&body<=400,"Cuerpo: "+body+" palabras"+(body>400?" (más de 400: tiende a apretar una página)":'')]);
+ $('checks').innerHTML=c.map(([ok,t])=>`<li><span class="${ok?'ok':'bad'}">${ok?'✓':'○'}</span> ${t.replace(/[&<>]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[x]))}</li>`).join('');
+ return c;
+}
+$('tCover').onclick=()=>setMode('cover');$('tReco').onclick=()=>setMode('reco');
+for(const id of ['me','f0','f1','f2','f3','f4'])$(id).addEventListener('input',render);
+$('copy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(build().text);$('copy').textContent="Copiado";setTimeout(()=>$('copy').textContent="Copiar texto",1500)};
+$('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([build().text],{type:'text/plain'}));a.download=(mode==='cover'?"carta-de-presentacion":"carta-de-recomendacion")+'.txt';a.click()};
+setMode('cover');
+const ex=document.createElement('button');ex.type='button';ex.textContent="Rellenar con un ejemplo";ex.onclick=fillExample;document.querySelector('.tabs').appendChild(ex);
+</script>
+</body></html>

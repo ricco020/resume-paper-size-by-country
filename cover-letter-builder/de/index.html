@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anschreiben in 3 Absätzen: kostenlos und privat (auch Empfehlungsschreiben)</title>
+<meta name="description" content="Schreiben Sie ein Anschreiben in drei kurzen Absätzen: Einleitung, Warum Sie, Schluss. Live-Vorschau, Wortzähler, prüft, ob Stelle und Firma genannt sind. Erstellt auch ein Empfehlungsschreiben. Alles läuft in Ihrem Browser.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/de/"><link rel="alternate" hreflang="fr" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/fr/"><link rel="alternate" hreflang="pt" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/pt/"><link rel="alternate" hreflang="es" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/es/"><link rel="alternate" hreflang="de" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/de/"><link rel="alternate" hreflang="en" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/"><link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;font-size:14px;display:block;margin:12px 0 4px}
+.hint{font-size:13px;opacity:.8;margin:2px 0 0}
+input,textarea{width:100%;font:15px/1.45 "IBM Plex Sans",sans-serif;padding:10px;border:1.5px solid var(--ink);background:#fff}
+textarea{min-height:90px;resize:vertical}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.sheet{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08);padding:28px 30px;font:14px/1.55 Georgia,serif;min-height:420px;white-space:pre-wrap}
+.tabs button,.act button{font:600 15px "IBM Plex Sans",sans-serif;padding:8px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;margin:0 6px 6px 0}
+.tabs button[aria-pressed=true],.act button.p{background:var(--accent);color:#fff}
+.checks{list-style:none;padding:0;margin:14px 0 0;font-size:15px}
+.checks li{border-bottom:1px dashed var(--line);padding:5px 0}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<p class="note"><a href="../../">Lebenslauf-Papierformat nach Land</a> · <a href="../../one-page/">Eine Seite oder zwei?</a> · <a href="../../resume-keyword-checker/">Stichwort-Check</a> · Anschreiben · <a href="../" hreflang="en">English version</a></p>
+<h1>Ein Anschreiben in <em>drei Absätzen</em></h1>
+<p class="lead">Die meisten Anschreiben sind zu lang und wiederholen den Lebenslauf. Dieser Generator behält den Aufbau, den Personaler in unter einer Minute lesen: auf welche Stelle Sie sich bewerben und warum Sie passen, zwei oder drei Fakten, die zur Anzeige passen, ein kurzer Schluss. Wechseln Sie zum <b>Empfehlungsschreiben</b>, wenn Sie für eine andere Person schreiben.</p>
+
+<div class="card">
+<div class="tabs"><button id="tCover" type="button" aria-pressed="true">Anschreiben</button><button id="tReco" type="button" aria-pressed="false">Empfehlungsschreiben</button></div>
+<div class="cols">
+<div>
+<label for="me">Ihr Name und Kontaktzeile</label><input id="me" placeholder="Lena Becker · lena@beispiel.de · 0151 2345678">
+<label for="f0" id="l0"></label><input id="f0">
+<label for="f1" id="l1"></label><input id="f1">
+<label for="f2" id="l2"></label><textarea id="f2"></textarea><p class="hint" id="h2"></p>
+<label for="f3" id="l3"></label><textarea id="f3" style="min-height:130px"></textarea><p class="hint" id="h3"></p>
+<label for="f4" id="l4"></label><textarea id="f4"></textarea><p class="hint" id="h4"></p>
+</div>
+<div>
+<div class="sheet" id="sheet"></div>
+<ul class="checks" id="checks"></ul>
+<div class="act" style="margin-top:12px"><button class="p" id="copy" type="button">Text kopieren</button><button id="dl" type="button">.txt herunterladen</button></div>
+</div>
+</div>
+</div>
+
+<h2>Warum drei Absätze</h2>
+<p>Der Lebenslauf listet Ihre Stationen bereits auf. Das Anschreiben hat nur eine Aufgabe: zwei oder drei davon mit <b>dieser</b> Anzeige zu verbinden. Deshalb nennt die Einleitung Stelle und Firma (ein Standardschreiben fällt sofort auf), der Mittelteil nennt Fakten mit Ergebnis, wo Sie eines haben („Rechnungsfehler um 30 % gesenkt“ schlägt „sorgfältig“), und der Schluss dankt dem Leser und sagt, dass Sie für ein Gespräch bereitstehen. Das passt mit Rand auf eine Seite.</p>
+<p><b>Länge.</b> Der Wortzähler läuft beim Tippen mit. Die Beispiele hinter „Mit Beispiel füllen“ haben etwa 100 Wörter Fließtext, genug, wenn jeder Satz einen Fakt trägt. Der Generator sperrt keinen längeren Text: Er markiert das Schreiben, sobald der Text 400 Wörter überschreitet und eine gedruckte Seite in normaler Schrift eng wird.</p>
+<p><b>Empfehlungsschreiben.</b> Dieselben drei Blöcke mit anderem Inhalt: woher Sie die Person kennen (Ihre Rolle, ihre Rolle, wie lange), zwei oder drei konkrete Beispiele ihrer Arbeit und Ergebnisse, dann eine klare Empfehlung und das Angebot, Rückfragen zu beantworten. Kennen Sie den Empfänger nicht, ist „An wen es betrifft“ weiterhin üblich.</p>
+
+<div class="app">
+<p><b>Auf dem Handy?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;hl=de&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dcover-letter-builder-de">Resume Builder für Android</a> hat dieselben drei Blöcke mit denselben Hinweisen, übernimmt Name und Kontaktdaten aus Ihrem Lebenslauf und exportiert das Anschreiben oder das Empfehlungsschreiben als PDF. Lebenslauf schreiben und eine Vorlage sind kostenlos. Der PDF-Export des Schreibens gehört zu Pro, zusammen mit allen Vorlagen und unbegrenzten Lebenslauf-Exporten.</p>
+</div>
+<p class="note">Von Play3rs. Diese Seite speichert und sendet nichts: Das Schreiben entsteht in Ihrem Browser.</p>
+</main>
+<script>
+// libelles tires de lib/l10n/app_de.arb (cles letter* et reco*)
+const MODES={
+ cover:{title:"Anschreiben",f:["Firma oder Empfänger", "Stelle, auf die Sie sich bewerben", "1. Einleitung", "2. Warum Sie", "3. Schluss"],
+  h:["", "", "Nennen Sie die Stelle und den wichtigsten Grund, warum Sie passen.", "Zwei oder drei Fakten aus Ihrer Erfahrung, die zur Stelle passen.", "Danken Sie dem Leser und sagen Sie, dass Sie für ein Gespräch bereitstehen."],
+  ex:["Northwind Logistik", "Koordinator Betrieb", "Ich bewerbe mich als Koordinator Betrieb bei Northwind Logistik. Drei Jahre Tagesdisposition bei einem regionalen Spediteur haben mich gelehrt, Sendungen in Bewegung zu halten, wenn sich Pläne ändern.", "Bei Brightline Fracht habe ich täglich 40 bis 60 Lieferungen über zwei Lager disponiert.\nIch habe die Liefer-Checkliste überarbeitet, verspätete Lieferungen sanken in sechs Monaten von 9 % auf 4 %.\nIch habe vier neue Disponenten in die Routensoftware eingearbeitet.", "Vielen Dank für Ihre Zeit. Gern erläutere ich Ihnen, wie ich Ihr Team unterstützen kann, und stehe diese Woche für ein Telefonat zur Verfügung."]},
+ reco:{title:"Empfehlungsschreiben",f:["Empfänger (oder: An wen es betrifft)", "Empfohlene Person", "1. Woher Sie die Person kennen", "2. Ihre Stärken", "3. Ihre Empfehlung"],
+  h:["", "", "Ihre Rolle, ihre Rolle und wie lange Sie zusammengearbeitet haben.", "Zwei oder drei konkrete Beispiele ihrer Arbeit und Ergebnisse.", "Empfehlen Sie die Person klar und bieten Sie Rückfragen an."],
+  ex:["An wen es betrifft", "Jordan Lee", "Ich habe Jordan Lee zwei Jahre als Leiter des Support-Teams bei Brightline Fracht geführt, wo Jordan als Senior Support Agent arbeitete.", "Jordan hat unsere mittlere Zeit bis zur ersten Antwort von 11 Stunden auf 3 gesenkt, indem das gemeinsame Postfach neu geordnet wurde.\nJordan hat die 25 Hilfeartikel geschrieben, die bis heute die meisten Kundenfragen beantworten.\nNeue Kollegen wollten häufiger bei Jordan hospitieren als bei jedem anderen im Team.", "Ich empfehle Jordan uneingeschränkt für jede Aufgabe im Kundenbetrieb. Rückfragen beantworte ich gern per E-Mail oder Telefon."]}
+};
+let mode='cover';
+const $=id=>document.getElementById(id);
+const words=s=>(s.trim().match(/\S+/g)||[]).length;
+const lines=s=>s.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+function setMode(m){
+ mode=m;const M=MODES[m];
+ $('tCover').setAttribute('aria-pressed',m==='cover');$('tReco').setAttribute('aria-pressed',m==='reco');
+ for(let i=0;i<5;i++){$('l'+i).textContent=M.f[i];$('f'+i).value='';$('f'+i).placeholder=M.ex[i].split('\n')[0];if($('h'+i))$('h'+i).textContent=M.h[i]}
+ render();
+}
+function fillExample(){const M=MODES[mode];for(let i=0;i<5;i++)$('f'+i).value=M.ex[i];if(!$('me').value)$('me').value="Lena Becker · lena@beispiel.de · 0151 2345678";render()}
+function build(){
+ const v=[0,1,2,3,4].map(i=>$('f'+i).value.trim()),me=$('me').value.trim();
+ const name=me.split('·')[0].trim();
+ const today=new Date().toLocaleDateString('de-DE',{year:'numeric',month:'long',day:'numeric'});
+ const out=[];
+ if(me)out.push(me,'');
+ out.push(today,'');
+ if(mode==='cover'){if(v[0])out.push(v[0],'');if(v[1])out.push("Betreff: "+v[1],'');out.push("Sehr geehrte Damen und Herren,",'')}
+ else{out.push(v[0]?v[0]+',':"An wen es betrifft,",'');if(v[1])out.push("Betreff: Empfehlung für "+v[1],'')}
+ for(const p of [v[2],lines(v[3]).join(' '),v[4]])if(p)out.push(p,'');
+ out.push("Mit freundlichen Grüßen,",name||'');
+ return {text:out.join('\n'),v};
+}
+function render(){
+ const {text,v}=build();$('sheet').textContent=text;
+ const body=words(v[2])+words(v[3])+words(v[4]);
+ const lc=s=>s.toLowerCase();
+ const facts=lines(v[3]).length;
+ const c=[];
+ if(mode==='cover'){
+  c.push([!!v[1]&&lc(v[2]).includes(lc(v[1])),"Die Einleitung nennt die Stelle"+(v[1]?' ("'+v[1]+'")':'')]);
+  c.push([!!v[0]&&lc(v[2]).includes(lc(v[0])),"Die Einleitung nennt die Firma"+(v[0]?' ("'+v[0]+'")':'')]);
+ }else{
+  c.push([!!v[1]&&lc(v[2]+' '+v[3]+' '+v[4]).includes(lc(v[1]).split(' ')[0]),"Das Schreiben nennt die empfohlene Person"]);
+ }
+ c.push([facts>=2&&facts<=3,"Mittelteil: "+facts+(facts===1?" Fakt":" Fakten")+" (Ziel: 2 oder 3, einer pro Zeile)"]);
+ c.push([/\d/.test(v[3]),"Der Mittelteil enthält mindestens eine Zahl (Ergebnis, Menge, Dauer)"]);
+ c.push([!!v[4],"Schlussabsatz geschrieben"]);
+ c.push([body>0&&body<=400,"Text: "+body+" Wörter"+(body>400?" (über 400: füllt wahrscheinlich mehr als eine Seite)":'')]);
+ $('checks').innerHTML=c.map(([ok,t])=>`<li><span class="${ok?'ok':'bad'}">${ok?'✓':'○'}</span> ${t.replace(/[&<>]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[x]))}</li>`).join('');
+ return c;
+}
+$('tCover').onclick=()=>setMode('cover');$('tReco').onclick=()=>setMode('reco');
+for(const id of ['me','f0','f1','f2','f3','f4'])$(id).addEventListener('input',render);
+$('copy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(build().text);$('copy').textContent="Kopiert";setTimeout(()=>$('copy').textContent="Text kopieren",1500)};
+$('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([build().text],{type:'text/plain'}));a.download=(mode==='cover'?"anschreiben":"empfehlungsschreiben")+'.txt';a.click()};
+setMode('cover');
+const ex=document.createElement('button');ex.type='button';ex.textContent="Mit Beispiel füllen";ex.onclick=fillExample;document.querySelector('.tabs').appendChild(ex);
+</script>
+</body></html>

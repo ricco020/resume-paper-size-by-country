@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lettre de motivation en 3 paragraphes : gratuit et privé (et lettre de recommandation)</title>
+<meta name="description" content="Rédigez une lettre de motivation en trois paragraphes courts : introduction, pourquoi vous, conclusion. Aperçu en direct, nombre de mots, vérifie que le poste et l'entreprise sont nommés. Fonctionne aussi pour une lettre de recommandation. Tout reste dans votre navigateur.">
+<link rel="canonical" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/fr/"><link rel="alternate" hreflang="fr" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/fr/"><link rel="alternate" hreflang="pt" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/pt/"><link rel="alternate" hreflang="es" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/es/"><link rel="alternate" hreflang="de" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/de/"><link rel="alternate" hreflang="en" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/"><link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/resume-paper-size-by-country/cover-letter-builder/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2a22;--paper:#f3efe4;--accent:#2f6f4f;--warn:#a8432a;--line:#d7cfbc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 10% 0,#e7e0cc 0,transparent 45%);color:var(--ink);font:17px/1.6 "IBM Plex Sans",Georgia,serif}
+main{max-width:980px;margin:0 auto;padding:40px 20px 60px}
+h1{font:800 clamp(30px,6vw,46px)/1.05 Fraunces,serif;margin:0 0 12px;letter-spacing:-.5px}
+h2{font:600 24px/1.2 Fraunces,serif;margin:36px 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:26px 0}
+label{font-weight:600;font-size:14px;display:block;margin:12px 0 4px}
+.hint{font-size:13px;opacity:.8;margin:2px 0 0}
+input,textarea{width:100%;font:15px/1.45 "IBM Plex Sans",sans-serif;padding:10px;border:1.5px solid var(--ink);background:#fff}
+textarea{min-height:90px;resize:vertical}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+.sheet{background:#fff;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.08);padding:28px 30px;font:14px/1.55 Georgia,serif;min-height:420px;white-space:pre-wrap}
+.tabs button,.act button{font:600 15px "IBM Plex Sans",sans-serif;padding:8px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;margin:0 6px 6px 0}
+.tabs button[aria-pressed=true],.act button.p{background:var(--accent);color:#fff}
+.checks{list-style:none;padding:0;margin:14px 0 0;font-size:15px}
+.checks li{border-bottom:1px dashed var(--line);padding:5px 0}
+.ok{color:var(--accent);font-weight:600}.bad{color:var(--warn);font-weight:600}
+.note{font-size:14px;opacity:.85}
+a{color:var(--warn)}
+.app{border-left:5px solid var(--accent);padding:6px 0 6px 16px;margin-top:30px}
+</style>
+</head>
+<body><main>
+<p class="note"><a href="../../">Format de CV par pays</a> · <a href="../../one-page/">Une page ou deux ?</a> · <a href="../../resume-keyword-checker/">Vérificateur de mots-clés</a> · Lettre de motivation · <a href="../" hreflang="en">English version</a></p>
+<h1>Une lettre de motivation en <em>trois paragraphes</em></h1>
+<p class="lead">La plupart des lettres de motivation sont trop longues et répètent le CV. Ce générateur garde la structure qu'un recruteur lit en moins d'une minute : le poste visé et pourquoi vous convenez, deux ou trois faits qui correspondent à l'annonce, une courte conclusion. Passez à <b>lettre de recommandation</b> si vous écrivez pour quelqu'un d'autre.</p>
+
+<div class="card">
+<div class="tabs"><button id="tCover" type="button" aria-pressed="true">Lettre de motivation</button><button id="tReco" type="button" aria-pressed="false">Lettre de recommandation</button></div>
+<div class="cols">
+<div>
+<label for="me">Votre nom et vos coordonnées</label><input id="me" placeholder="Camille Martin · camille@exemple.fr · 06 12 34 56 78">
+<label for="f0" id="l0"></label><input id="f0">
+<label for="f1" id="l1"></label><input id="f1">
+<label for="f2" id="l2"></label><textarea id="f2"></textarea><p class="hint" id="h2"></p>
+<label for="f3" id="l3"></label><textarea id="f3" style="min-height:130px"></textarea><p class="hint" id="h3"></p>
+<label for="f4" id="l4"></label><textarea id="f4"></textarea><p class="hint" id="h4"></p>
+</div>
+<div>
+<div class="sheet" id="sheet"></div>
+<ul class="checks" id="checks"></ul>
+<div class="act" style="margin-top:12px"><button class="p" id="copy" type="button">Copier le texte</button><button id="dl" type="button">Télécharger .txt</button></div>
+</div>
+</div>
+</div>
+
+<h2>Pourquoi trois paragraphes</h2>
+<p>Le CV liste déjà vos postes. La lettre n'a qu'une tâche : relier deux ou trois d'entre eux à <b>cette</b> annonce. L'introduction nomme donc le poste et l'entreprise (une lettre générique se repère tout de suite), le milieu donne des faits avec un résultat quand vous en avez un (« réduit les erreurs de facturation de 30 % » vaut mieux que « rigoureux »), la conclusion remercie le lecteur et dit que vous êtes disponible pour un entretien. Cela tient sur une page, avec de la marge.</p>
+<p><b>Longueur.</b> Le nombre de mots s'affiche pendant la saisie. Les exemples du bouton « Remplir avec un exemple » font environ 100 mots de corps de texte, ce qui suffit quand chaque phrase porte un fait. Le générateur ne bloque pas un texte plus long : il le signale au-delà de 400 mots, où la lettre commence à remplir une page imprimée en police normale.</p>
+<p><b>Lettre de recommandation.</b> Mêmes trois blocs, autre contenu : comment vous connaissez la personne (votre rôle, le sien, la durée), deux ou trois exemples concrets de son travail et de ses résultats, puis une recommandation claire et une offre de répondre aux questions. Si vous ne connaissez pas le destinataire, « À qui de droit » reste accepté.</p>
+
+<div class="app">
+<p><b>Sur votre téléphone ?</b> <a href="https://play.google.com/store/apps/details?id=com.play3rs.resumebuilder&amp;hl=fr&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dcover-letter-builder-fr">Resume Builder pour Android</a> reprend les mêmes trois blocs avec les mêmes conseils, réutilise le nom et les coordonnées de votre CV, et exporte la lettre de motivation ou la lettre de recommandation en PDF. Écrire le CV et un modèle sont gratuits. L'export PDF de la lettre fait partie de Pro, avec tous les modèles et les exports de CV illimités.</p>
+</div>
+<p class="note">Créé par Play3rs. Cette page ne stocke rien et n'envoie rien : la lettre est construite dans votre navigateur.</p>
+</main>
+<script>
+// libelles tires de lib/l10n/app_fr.arb (cles letter* et reco*)
+const MODES={
+ cover:{title:"Lettre de motivation",f:["Entreprise ou destinataire", "Poste visé", "1. Introduction", "2. Pourquoi vous", "3. Conclusion"],
+  h:["", "", "Indiquez le poste visé et la raison principale pour laquelle vous convenez.", "Deux ou trois faits de votre parcours qui correspondent au poste.", "Remerciez le lecteur et dites que vous êtes disponible pour un entretien."],
+  ex:["Northwind Logistique", "Coordinateur des opérations", "Je me permets de postuler au poste de Coordinateur des opérations chez Northwind Logistique. Trois ans à piloter les expéditions quotidiennes d'un transporteur régional m'ont appris à garder les colis en mouvement quand les plans changent.", "Chez Brightline Fret, j'ai planifié 40 à 60 livraisons par jour sur deux dépôts.\nJ'ai refondu la liste de contrôle des livraisons : les retards sont passés de 9 % à 4 % en six mois.\nJ'ai formé quatre nouveaux répartiteurs au logiciel de tournées.", "Je vous remercie de l'attention portée à ma candidature. Je serais heureux d'échanger sur ma contribution à votre équipe et je suis disponible pour un entretien cette semaine."]},
+ reco:{title:"Lettre de recommandation",f:["Destinataire (ou : À qui de droit)", "Personne recommandée", "1. Comment vous la connaissez", "2. Ses points forts", "3. Votre recommandation"],
+  h:["", "", "Votre rôle, le sien, et la durée de votre collaboration.", "Deux ou trois exemples concrets de son travail et de ses résultats.", "Recommandez-la clairement et proposez de répondre aux questions."],
+  ex:["À qui de droit", "Jordan Lee", "J'ai dirigé Jordan Lee pendant deux ans comme responsable de l'équipe support chez Brightline Fret, où Jordan était conseiller support senior.", "Jordan a ramené notre délai moyen de première réponse de 11 heures à 3 en réorganisant la boîte de réception partagée.\nJordan a rédigé les 25 articles d'aide qui répondent encore à la plupart des questions clients.\nLes nouveaux arrivants demandaient à suivre Jordan plus que tout autre membre de l'équipe.", "Je recommande Jordan sans réserve pour tout poste en opérations clients. Je réponds volontiers aux questions par mail ou par téléphone."]}
+};
+let mode='cover';
+const $=id=>document.getElementById(id);
+const words=s=>(s.trim().match(/\S+/g)||[]).length;
+const lines=s=>s.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+function setMode(m){
+ mode=m;const M=MODES[m];
+ $('tCover').setAttribute('aria-pressed',m==='cover');$('tReco').setAttribute('aria-pressed',m==='reco');
+ for(let i=0;i<5;i++){$('l'+i).textContent=M.f[i];$('f'+i).value='';$('f'+i).placeholder=M.ex[i].split('\n')[0];if($('h'+i))$('h'+i).textContent=M.h[i]}
+ render();
+}
+function fillExample(){const M=MODES[mode];for(let i=0;i<5;i++)$('f'+i).value=M.ex[i];if(!$('me').value)$('me').value="Camille Martin · camille@exemple.fr · 06 12 34 56 78";render()}
+function build(){
+ const v=[0,1,2,3,4].map(i=>$('f'+i).value.trim()),me=$('me').value.trim();
+ const name=me.split('·')[0].trim();
+ const today=new Date().toLocaleDateString('fr-FR',{year:'numeric',month:'long',day:'numeric'});
+ const out=[];
+ if(me)out.push(me,'');
+ out.push(today,'');
+ if(mode==='cover'){if(v[0])out.push(v[0],'');if(v[1])out.push("Objet : "+v[1],'');out.push("Madame, Monsieur,",'')}
+ else{out.push(v[0]?v[0]+',':"À qui de droit,",'');if(v[1])out.push("Objet : recommandation de "+v[1],'')}
+ for(const p of [v[2],lines(v[3]).join(' '),v[4]])if(p)out.push(p,'');
+ out.push("Cordialement,",name||'');
+ return {text:out.join('\n'),v};
+}
+function render(){
+ const {text,v}=build();$('sheet').textContent=text;
+ const body=words(v[2])+words(v[3])+words(v[4]);
+ const lc=s=>s.toLowerCase();
+ const facts=lines(v[3]).length;
+ const c=[];
+ if(mode==='cover'){
+  c.push([!!v[1]&&lc(v[2]).includes(lc(v[1])),"L’introduction nomme le poste"+(v[1]?' ("'+v[1]+'")':'')]);
+  c.push([!!v[0]&&lc(v[2]).includes(lc(v[0])),"L’introduction nomme l’entreprise"+(v[0]?' ("'+v[0]+'")':'')]);
+ }else{
+  c.push([!!v[1]&&lc(v[2]+' '+v[3]+' '+v[4]).includes(lc(v[1]).split(' ')[0]),"La lettre nomme la personne recommandée"]);
+ }
+ c.push([facts>=2&&facts<=3,"Bloc central : "+facts+(facts===1?" fait":" faits")+" (visez 2 ou 3, un par ligne)"]);
+ c.push([/\d/.test(v[3]),"Le bloc central contient au moins un chiffre (résultat, quantité, durée)"]);
+ c.push([!!v[4],"Paragraphe de conclusion rédigé"]);
+ c.push([body>0&&body<=400,"Corps : "+body+" mots"+(body>400?" (plus de 400 : risque de déborder d’une page)":'')]);
+ $('checks').innerHTML=c.map(([ok,t])=>`<li><span class="${ok?'ok':'bad'}">${ok?'✓':'○'}</span> ${t.replace(/[&<>]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[x]))}</li>`).join('');
+ return c;
+}
+$('tCover').onclick=()=>setMode('cover');$('tReco').onclick=()=>setMode('reco');
+for(const id of ['me','f0','f1','f2','f3','f4'])$(id).addEventListener('input',render);
+$('copy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(build().text);$('copy').textContent="Copié";setTimeout(()=>$('copy').textContent="Copier le texte",1500)};
+$('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([build().text],{type:'text/plain'}));a.download=(mode==='cover'?"lettre-de-motivation":"lettre-de-recommandation")+'.txt';a.click()};
+setMode('cover');
+const ex=document.createElement('button');ex.type='button';ex.textContent="Remplir avec un exemple";ex.onclick=fillExample;document.querySelector('.tabs').appendChild(ex);
+</script>
+</body></html>
